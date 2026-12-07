@@ -1,0 +1,20 @@
+{
+    "max_items_per_feed": 5,
+    "feeds": [
+        {
+            "name": "Anthropic News",
+            "url": "https://www.anthropic.com/news/rss.xml",
+            "category": "AI"
+        },
+        {
+            "name": "OpenAI News",
+            "url": "https://openai.com/news/rss.xml",
+            "category": "AI"
+        },
+        {
+            "name": "Hacker News",
+            "url": "https://hnrss.org/frontpage",
+            "category": "Dev"
+        }
+    ]
+}

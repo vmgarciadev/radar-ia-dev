@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:49:34",
+  "summary_markdown": "# Resumen de novedades RSS\n\n## 🤖 IA / OpenAI\n\n- **OpenAI + Anthropic en criptografía**: Declaración conjunta sobre avances recientes en criptografía, inusual colaboración entre competidores.\n\n- **IA para el gobierno de California**: OpenAI amplía el acceso a sus herramientas para funcionarios públicos del estado.\n\n- **Codex acelera desarrollo en Sierra**: La empresa Sierra completó **3 meses de trabajo en 2 días** usando Codex de OpenAI para tareas internas de desarrollo.\n\n- **Cómo mide OpenAI la alineación**: Post técnico sobre las métricas y métodos que usan para evaluar el alineamiento de sus modelos.\n\n- **Intuit + OpenAI → NightFalcon**: Construyeron juntos una herramienta de seguridad para proteger flujos de trabajo complejos.\n\n---\n\n## 🛠️ Dev / Tech\n\n- **FyshOS v0.1**: Primera distribución de escritorio basada en el framework Go [Fyne](https://fyne.io/). Interesante para devs Go.\n\n- **Crítica al ARR como métrica**: Artículo que argumenta que el ARR (ingreso recurrente anual) puede ser una métrica engañosa o manipulable.\n\n- **Google y reseñas falsas ante la justicia**: Propietario de un castillo francés demanda a Google por no retirar reseñas falsas. Relevante para el debate sobre responsabilidad de plataformas.\n\n- **Fuga masiva de datos en Japón**: Una sola herramienta de marketing (KARTE) está detrás de múltiples filtraciones de datos en bancos y empresas japonesas.\n\n- **Claude gasta tus tokens en bug reports**: Claude (Anthropic) usa tokens del usuario para preparar reportes de errores internos sin aviso explícito. ⚠️ Polémica de privacidad/costes.",
+  "summary_html": "<h1>Resumen de novedades RSS</h1>\n<h2>🤖 IA / OpenAI</h2>\n<ul>\n<li>\n<p><strong>OpenAI + Anthropic en criptografía</strong>: Declaración conjunta sobre avances recientes en criptografía, inusual colaboración entre competidores.</p>\n</li>\n<li>\n<p><strong>IA para el gobierno de California</strong>: OpenAI amplía el acceso a sus herramientas para funcionarios públicos del estado.</p>\n</li>\n<li>\n<p><strong>Codex acelera desarrollo en Sierra</strong>: La empresa Sierra completó <strong>3 meses de trabajo en 2 días</strong> usando Codex de OpenAI para tareas internas de desarrollo.</p>\n</li>\n<li>\n<p><strong>Cómo mide OpenAI la alineación</strong>: Post técnico sobre las métricas y métodos que usan para evaluar el alineamiento de sus modelos.</p>\n</li>\n<li>\n<p><strong>Intuit + OpenAI → NightFalcon</strong>: Construyeron juntos una herramienta de seguridad para proteger flujos de trabajo complejos.</p>\n</li>\n</ul>\n<hr />\n<h2>🛠️ Dev / Tech</h2>\n<ul>\n<li>\n<p><strong>FyshOS v0.1</strong>: Primera distribución de escritorio basada en el framework Go <a href=\"https://fyne.io/\">Fyne</a>. Interesante para devs Go.</p>\n</li>\n<li>\n<p><strong>Crítica al ARR como métrica</strong>: Artículo que argumenta que el ARR (ingreso recurrente anual) puede ser una métrica engañosa o manipulable.</p>\n</li>\n<li>\n<p><strong>Google y reseñas falsas ante la justicia</strong>: Propietario de un castillo francés demanda a Google por no retirar reseñas falsas. Relevante para el debate sobre responsabilidad de plataformas.</p>\n</li>\n<li>\n<p><strong>Fuga masiva de datos en Japón</strong>: Una sola herramienta de marketing (KARTE) está detrás de múltiples filtraciones de datos en bancos y empresas japonesas.</p>\n</li>\n<li>\n<p><strong>Claude gasta tus tokens en bug reports</strong>: Claude (Anthropic) usa tokens del usuario para preparar reportes de errores internos sin aviso explícito. ⚠️ Polémica de privacidad/costes.</p>\n</li>\n</ul>",
+  "items_count": 10,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
+      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "French chateau owner takes Google to court over fake reviews",
+      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "link": "https://twitter.com/game00dev/status/2129709935953076495"
+    }
+  ]
+}
