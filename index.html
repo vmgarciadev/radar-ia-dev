@@ -59,6 +59,28 @@
             font-size: 0.9rem;
         }
 
+        .header-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .date-select {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            padding: 0.45rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .date-select:focus {
+            border-color: var(--accent);
+        }
+
         .meta-pill {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -76,7 +98,6 @@
             margin-bottom: 2rem;
         }
 
-        /* Estilos para el summary_html generado por el motor */
         .summary-content h1 {
             display: none;
         }
@@ -233,7 +254,12 @@
                 <h1>Radar IA Dev</h1>
                 <p>Síntesis diaria automatizada de IA y desarrollo</p>
             </div>
-            <div class="meta-pill" id="meta-info">Cargando edición...</div>
+            <div class="header-controls">
+                <select id="date-select" class="date-select" aria-label="Seleccionar edición">
+                    <option value="latest">Última edición</option>
+                </select>
+                <div class="meta-pill" id="meta-info">Cargando...</div>
+            </div>
         </header>
 
         <main>
@@ -263,26 +289,48 @@
 
     <script>
         let allItems = [];
+        let activeFilter = "ALL";
 
-        async function loadRadar() {
+        async function loadArchive() {
+            const select = document.getElementById("date-select");
             try {
-                const response = await fetch("./data/latest.json?t=" + Date.now());
-                if (!response.ok) throw new Error("No se pudo cargar data/latest.json");
+                const res = await fetch("./data/archive.json?t=" + Date.now());
+                if (!res.ok) return;
+                const archive = await res.json();
+                if (!Array.isArray(archive) || archive.length === 0) return;
+
+                select.innerHTML = archive.map((entry, idx) => {
+                    const label = idx === 0 ? `${entry.date} (Última)` : entry.date;
+                    return `<option value="${entry.date}">${label}</option>`;
+                }).join("");
+            } catch (_) {
+                // Si aún no existe archive.json, se mantiene "Última edición"
+            }
+        }
+
+        async function loadEdition(dateOrLatest = "latest") {
+            try {
+                const path = dateOrLatest === "latest"
+                    ? "./data/latest.json?t=" + Date.now()
+                    : `./data/${dateOrLatest}.json?t=` + Date.now();
+
+                const response = await fetch(path);
+                if (!response.ok) throw new Error(`No se pudo cargar ${path}`);
                 const data = await response.json();
 
                 const generatedTime = data.generated_at ? data.generated_at.split("T")[1].slice(0, 5) : "";
                 document.getElementById("meta-info").textContent =
-                    `Edición ${data.date} · ${generatedTime} UTC · ${data.items_count} artículos`;
+                    `${data.date} · ${generatedTime} UTC · ${data.items_count} artículos`;
 
                 document.getElementById("summary-container").innerHTML = data.summary_html;
                 document.getElementById("sources-title").textContent =
                     `Fuentes analizadas (${data.items_count})`;
 
                 allItems = data.items || [];
-                renderItems("ALL");
+                renderItems(activeFilter);
             } catch (err) {
                 document.getElementById("summary-container").innerHTML =
-                    `<p style="color:#f87171;">Error cargando los datos: ${err.message}. Abre la web mediante un servidor local (ej. Live Server o python -m http.server).</p>`;
+                    `<p style="color:#f87171;">Error cargando los datos: ${err.message}</p>`;
             }
         }
 
@@ -303,18 +351,27 @@
           </div>
           <span class="arrow">↗</span>
         </a>
-      `).join("");
+     `).join("");
         }
+
+        document.getElementById("date-select").addEventListener("change", (e) => {
+            loadEdition(e.target.value);
+        });
 
         document.querySelectorAll(".filter-btn").forEach(btn => {
             btn.addEventListener("click", () => {
                 document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
                 btn.classList.add("active");
-                renderItems(btn.dataset.filter);
+                activeFilter = btn.dataset.filter;
+                renderItems(activeFilter);
             });
         });
 
-        loadRadar();
+        (async () => {
+            await loadArchive();
+            const firstValue = document.getElementById("date-select").value || "latest";
+            await loadEdition(firstValue);
+        })();
     </script>
 </body>
 

@@ -56,6 +56,25 @@ def save_seen_links(data_dir: Path, seen_links: set[str]) -> None:
     seen_file.write_text(json.dumps(trimmed, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def update_archive_json(data_dir: Path, date_iso: str, items_count: int) -> None:
+    archive_file = data_dir / "archive.json"
+    entries: list[dict] = []
+
+    if archive_file.exists():
+        try:
+            loaded = json.loads(archive_file.read_text(encoding="utf-8"))
+            if isinstance(loaded, list):
+                entries = [
+                    e for e in loaded if isinstance(e, dict) and e.get("date") != date_iso
+                ]
+        except (json.JSONDecodeError, TypeError):
+            entries = []
+
+    entries.append({"date": date_iso, "items_count": items_count})
+    entries.sort(key=lambda e: e["date"], reverse=True)
+    archive_file.write_text(json.dumps(entries, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
 def save_edition_json(
     data_dir: Path,
     date_iso: str,
@@ -80,6 +99,7 @@ def save_edition_json(
     serialized = json.dumps(payload, ensure_ascii=False, indent=2)
     daily_file.write_text(serialized, encoding="utf-8")
     latest_file.write_text(serialized, encoding="utf-8")
+    update_archive_json(data_dir, date_iso, len(items))
 
     return daily_file
 
