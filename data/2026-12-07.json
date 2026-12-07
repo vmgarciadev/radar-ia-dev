@@ -1,69 +1,87 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T02:49:34",
-  "summary_markdown": "# Resumen de novedades RSS\n\n## 🤖 IA / OpenAI\n\n- **OpenAI + Anthropic en criptografía**: Declaración conjunta sobre avances recientes en criptografía, inusual colaboración entre competidores.\n\n- **IA para el gobierno de California**: OpenAI amplía el acceso a sus herramientas para funcionarios públicos del estado.\n\n- **Codex acelera desarrollo en Sierra**: La empresa Sierra completó **3 meses de trabajo en 2 días** usando Codex de OpenAI para tareas internas de desarrollo.\n\n- **Cómo mide OpenAI la alineación**: Post técnico sobre las métricas y métodos que usan para evaluar el alineamiento de sus modelos.\n\n- **Intuit + OpenAI → NightFalcon**: Construyeron juntos una herramienta de seguridad para proteger flujos de trabajo complejos.\n\n---\n\n## 🛠️ Dev / Tech\n\n- **FyshOS v0.1**: Primera distribución de escritorio basada en el framework Go [Fyne](https://fyne.io/). Interesante para devs Go.\n\n- **Crítica al ARR como métrica**: Artículo que argumenta que el ARR (ingreso recurrente anual) puede ser una métrica engañosa o manipulable.\n\n- **Google y reseñas falsas ante la justicia**: Propietario de un castillo francés demanda a Google por no retirar reseñas falsas. Relevante para el debate sobre responsabilidad de plataformas.\n\n- **Fuga masiva de datos en Japón**: Una sola herramienta de marketing (KARTE) está detrás de múltiples filtraciones de datos en bancos y empresas japonesas.\n\n- **Claude gasta tus tokens en bug reports**: Claude (Anthropic) usa tokens del usuario para preparar reportes de errores internos sin aviso explícito. ⚠️ Polémica de privacidad/costes.",
-  "summary_html": "<h1>Resumen de novedades RSS</h1>\n<h2>🤖 IA / OpenAI</h2>\n<ul>\n<li>\n<p><strong>OpenAI + Anthropic en criptografía</strong>: Declaración conjunta sobre avances recientes en criptografía, inusual colaboración entre competidores.</p>\n</li>\n<li>\n<p><strong>IA para el gobierno de California</strong>: OpenAI amplía el acceso a sus herramientas para funcionarios públicos del estado.</p>\n</li>\n<li>\n<p><strong>Codex acelera desarrollo en Sierra</strong>: La empresa Sierra completó <strong>3 meses de trabajo en 2 días</strong> usando Codex de OpenAI para tareas internas de desarrollo.</p>\n</li>\n<li>\n<p><strong>Cómo mide OpenAI la alineación</strong>: Post técnico sobre las métricas y métodos que usan para evaluar el alineamiento de sus modelos.</p>\n</li>\n<li>\n<p><strong>Intuit + OpenAI → NightFalcon</strong>: Construyeron juntos una herramienta de seguridad para proteger flujos de trabajo complejos.</p>\n</li>\n</ul>\n<hr />\n<h2>🛠️ Dev / Tech</h2>\n<ul>\n<li>\n<p><strong>FyshOS v0.1</strong>: Primera distribución de escritorio basada en el framework Go <a href=\"https://fyne.io/\">Fyne</a>. Interesante para devs Go.</p>\n</li>\n<li>\n<p><strong>Crítica al ARR como métrica</strong>: Artículo que argumenta que el ARR (ingreso recurrente anual) puede ser una métrica engañosa o manipulable.</p>\n</li>\n<li>\n<p><strong>Google y reseñas falsas ante la justicia</strong>: Propietario de un castillo francés demanda a Google por no retirar reseñas falsas. Relevante para el debate sobre responsabilidad de plataformas.</p>\n</li>\n<li>\n<p><strong>Fuga masiva de datos en Japón</strong>: Una sola herramienta de marketing (KARTE) está detrás de múltiples filtraciones de datos en bancos y empresas japonesas.</p>\n</li>\n<li>\n<p><strong>Claude gasta tus tokens en bug reports</strong>: Claude (Anthropic) usa tokens del usuario para preparar reportes de errores internos sin aviso explícito. ⚠️ Polémica de privacidad/costes.</p>\n</li>\n</ul>",
-  "items_count": 10,
+  "generated_at": "2026-12-07T02:45:46",
+  "summary_markdown": "## IA\n\n### Qwen 4: LLM compacto de alto rendimiento para dispositivos edge\nAlibaba lanza Qwen 4, una familia de modelos diseñada para correr eficientemente en hardware local (móviles, PCs, edge devices) con calidad competitiva frente a modelos mucho mayores. Incluye variantes desde 0.6B hasta 32B parámetros con soporte mejorado de razonamiento y contexto largo.\n**Por qué importa:** Si construyes apps con inferencia local o necesitas reducir costes de API, Qwen 4 es uno de los modelos open-weight más capaces para ese escenario hoy mismo. Disponible directo en Hugging Face.\n`[Alto impacto]`\n\n---\n\n### Molmo 3: Visión-lenguaje con comprensión 3D (open)\nAllen AI publica Molmo 3, que añade comprensión espacial 3D y grounding (localizar objetos en imagen/espacio) a su VLM open-source. Supera a modelos propietarios en benchmarks de percepción espacial.\n**Por qué importa:** Raro ver capacidades 3D + grounding en un modelo abierto. Útil para robótica, AR, análisis de escenas o cualquier pipeline que necesite razonar sobre posición de objetos en imágenes.\n`[Alto impacto]`\n\n---\n\n### Ash: modelo de Physical AI compacto para robótica edge\nMultiverse Computing presenta Ash, un modelo compacto orientado a robots físicos que opera en hardware edge con restricciones de latencia y energía.\n**Por qué importa:** El espacio de Physical AI aún es incipiente en open-weights. Interesante como referencia arquitectónica si trabajas en robótica o sistemas embebidos con inferencia en tiempo real, aunque el impacto práctico inmediato es limitado.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### Python 3.15.2 / 3.14.10 / 3.13.18 / 3.12.16 / 3.11.18 — Parches de seguridad\nLanzamiento simultáneo de parches de seguridad y correcciones para las cinco ramas activas de Python.\n**Por qué importa:** Actualización obligatoria si usas cualquiera de estas versiones en producción. Revisar changelogs para identificar CVEs relevantes a tu stack.\n`[Alto impacto]`\n\n---\n\n### Python 3.16.0 alpha 2 disponible\nSegunda alpha del próximo ciclo de desarrollo de Python, con nuevas características experimentales.\n**Por qué importa:** Momento ideal para probar tu código base contra la versión futura, reportar incompatibilidades y seguir la evolución del lenguaje antes de que llegue a producción.\n`[Útil]`\n\n---\n\n### Cloudflare: post-quantum en 2027 (Project Quantum Leap)\nCloudflare anuncia un roadmap concreto para migrar toda su infraestructura a criptografía post-cuántica (PQC) antes de 2027, usando los estándares NIST (ML-KEM, ML-DSA).\n**Por qué importa:** Si tu arquitectura depende de Cloudflare, esto es transparente para ti. Pero es la señal más clara hasta ahora de que PQC deja de ser teórica: necesitas planificar la migración de tus propios sistemas de PKI y TLS antes de ese horizonte.\n`[Alto impacto]`\n\n---\n\n### Cloudflare: la criptografía post-cuántica sigue siendo segura\nPost aclaratorio de Cloudflare ante rumores recientes sobre vulnerabilidades en algoritmos PQC, explicando el estado real de los estándares NIST y qué ataques son o no viables.\n**Por qué importa:** Ruido mediático puede generar decisiones técnicas incorrectas. Lectura rápida re",
+  "summary_html": "<h2>IA</h2>\n<h3>Qwen 4: LLM compacto de alto rendimiento para dispositivos edge</h3>\n<p>Alibaba lanza Qwen 4, una familia de modelos diseñada para correr eficientemente en hardware local (móviles, PCs, edge devices) con calidad competitiva frente a modelos mucho mayores. Incluye variantes desde 0.6B hasta 32B parámetros con soporte mejorado de razonamiento y contexto largo.<br />\n<strong>Por qué importa:</strong> Si construyes apps con inferencia local o necesitas reducir costes de API, Qwen 4 es uno de los modelos open-weight más capaces para ese escenario hoy mismo. Disponible directo en Hugging Face.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Molmo 3: Visión-lenguaje con comprensión 3D (open)</h3>\n<p>Allen AI publica Molmo 3, que añade comprensión espacial 3D y grounding (localizar objetos en imagen/espacio) a su VLM open-source. Supera a modelos propietarios en benchmarks de percepción espacial.<br />\n<strong>Por qué importa:</strong> Raro ver capacidades 3D + grounding en un modelo abierto. Útil para robótica, AR, análisis de escenas o cualquier pipeline que necesite razonar sobre posición de objetos en imágenes.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Ash: modelo de Physical AI compacto para robótica edge</h3>\n<p>Multiverse Computing presenta Ash, un modelo compacto orientado a robots físicos que opera en hardware edge con restricciones de latencia y energía.<br />\n<strong>Por qué importa:</strong> El espacio de Physical AI aún es incipiente en open-weights. Interesante como referencia arquitectónica si trabajas en robótica o sistemas embebidos con inferencia en tiempo real, aunque el impacto práctico inmediato es limitado.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Python 3.15.2 / 3.14.10 / 3.13.18 / 3.12.16 / 3.11.18 — Parches de seguridad</h3>\n<p>Lanzamiento simultáneo de parches de seguridad y correcciones para las cinco ramas activas de Python.<br />\n<strong>Por qué importa:</strong> Actualización obligatoria si usas cualquiera de estas versiones en producción. Revisar changelogs para identificar CVEs relevantes a tu stack.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Python 3.16.0 alpha 2 disponible</h3>\n<p>Segunda alpha del próximo ciclo de desarrollo de Python, con nuevas características experimentales.<br />\n<strong>Por qué importa:</strong> Momento ideal para probar tu código base contra la versión futura, reportar incompatibilidades y seguir la evolución del lenguaje antes de que llegue a producción.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Cloudflare: post-quantum en 2027 (Project Quantum Leap)</h3>\n<p>Cloudflare anuncia un roadmap concreto para migrar toda su infraestructura a criptografía post-cuántica (PQC) antes de 2027, usando los estándares NIST (ML-KEM, ML-DSA).<br />\n<strong>Por qué importa:</strong> Si tu arquitectura depende de Cloudflare, esto es transparente para ti. Pero es la señal más clara hasta ahora de que PQC deja de ser teórica: necesitas planificar la migración de tus propios sistemas de PKI y TLS antes de ese horizonte.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Cloudflare: la criptografía post-cuántica sigue siendo segura</h3>\n<p>Post aclaratorio de Cloudflare ante rumores recientes sobre vulnerabilidades en algoritmos PQC, explicando el estado real de los estándares NIST y qué ataques son o no viables.<br />\n<strong>Por qué importa:</strong> Ruido mediático puede generar decisiones técnicas incorrectas. Lectura rápida re</p>",
+  "items_count": 13,
   "items": [
     {
-      "source": "OpenAI News",
+      "source": "Hugging Face Blog",
       "category": "AI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     },
     {
-      "source": "OpenAI News",
+      "source": "Hugging Face Blog",
       "category": "AI",
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government"
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4"
     },
     {
-      "source": "OpenAI News",
+      "source": "Hugging Face Blog",
       "category": "AI",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
-      "source": "OpenAI News",
-      "category": "AI",
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment"
-    },
-    {
-      "source": "OpenAI News",
-      "category": "AI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit"
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "link": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash",
-      "link": "http://fyne.io/blog/2026/12/06/fyshos-0.1/"
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "link": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
     },
     {
-      "source": "Hacker News",
+      "source": "Python Insider",
       "category": "Dev",
-      "title": "\"ARR\" Stands for \"Fraud\"",
-      "link": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html"
+      "title": "XTM Transifex sponsors Python’s documentation translations",
+      "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/"
     },
     {
-      "source": "Hacker News",
+      "source": "Python Insider",
       "category": "Dev",
-      "title": "French chateau owner takes Google to court over fake reviews",
-      "link": "https://www.connexionfrance.com/news/french-chateau-owner-takes-google-to-court-over-fake-reviews/823140"
+      "title": "Python 3.16.0 alpha 2 is now available",
+      "link": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/"
     },
     {
-      "source": "Hacker News",
+      "source": "Python Insider",
       "category": "Dev",
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "link": "https://unseen-japan.com/karte-data-leak-japan-banks/"
+      "title": "Python 3.15.2, 3.14.10, 3.13.18, 3.12.16 and 3.11.18 are out",
+      "link": "https://blog.python.org/2026/10/python-3152-31410-31318-31216-31118/"
     },
     {
-      "source": "Hacker News",
+      "source": "GitHub Blog",
       "category": "Dev",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495"
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Varlock is joining Cloudflare",
+      "link": "https://blog.cloudflare.com/varlock-joins-cloudflare/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Post-quantum cryptography is still safe",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe/"
     }
   ]
 }
