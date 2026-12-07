@@ -161,13 +161,17 @@ def main() -> None:
     client = anthropic.Anthropic(api_key=anthropic_key)
     message = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=800,
+        max_tokens=1000,
         messages=[
             {
                 "role": "user",
                 "content": (
-                    "Resume en español, de forma clara y breve para un desarrollador, "
-                    "las novedades más relevantes de esta lista de enlaces RSS:\n\n"
+                    "Actúa como un editor técnico para desarrolladores de software e IA. "
+                    "Analiza esta lista de enlaces RSS, descarta ruido promocional o irrelevante "
+                    "y resume en español las novedades con mayor impacto práctico o técnico.\n\n"
+                    "Organiza la respuesta con encabezados claros (`## IA` y `## Dev / Ingeniería`) "
+                    "y, en cada punto, indica brevemente: qué es, por qué importa a un dev y una etiqueta "
+                    "corta de impacto (`[Alto impacto]` o `[Útil]`). Sé conciso y directo.\n\n"
                     f"{noticias_texto}"
                 ),
             }

@@ -1,5 +1,5 @@
 {
-    "max_items_per_feed": 5,
+    "max_items_per_feed": 3,
     "feeds": [
         {
             "name": "Anthropic News",
@@ -12,8 +12,28 @@
             "category": "AI"
         },
         {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/feed.xml",
+            "category": "AI"
+        },
+        {
             "name": "Hacker News",
             "url": "https://hnrss.org/frontpage",
+            "category": "Dev"
+        },
+        {
+            "name": "Python Insider",
+            "url": "https://blog.python.org/feeds/posts/default?alt=rss",
+            "category": "Dev"
+        },
+        {
+            "name": "GitHub Blog",
+            "url": "https://github.blog/feed/",
+            "category": "Dev"
+        },
+        {
+            "name": "Cloudflare Blog",
+            "url": "https://blog.cloudflare.com/rss/",
             "category": "Dev"
         }
     ]
