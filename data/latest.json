@@ -1,27 +1,45 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:29:53",
-  "summary_markdown": "## IA\n\n*No hay entradas relevantes de IA en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n**FreeCAD 1.0 → v26.3 lanzado, con ciclo de 3 releases anuales**\nFreeCAD adopta un nuevo cadencio de lanzamientos (3 por año), señal de madurez del proyecto. Relevante para devs que integran CAD open source en pipelines de fabricación, robótica o generación de geometría 3D.\n`[Útil]`\n\n---\n\n> **Descartados como ruido:**\n> - **Disputa legal startup/CEO ($4.6M):** Caso judicial sin impacto técnico práctico.\n> - **Pelican en ASCII con `<pre>`:** Curioso como experimento creativo, pero sin valor técnico aplicable.\n\n---\n\n> ⚠️ **Nota editorial:** Esta tanda de enlaces es muy escasa y de bajo valor técnico. Para obtener un resumen de mayor densidad informativa, se recomienda ampliar las fuentes RSS con feeds como *The Pragmatic Engineer*, *lobste.rs*, *changelog.com* o los blogs técnicos de Anthropic, OpenAI, Google DeepMind y similares.",
-  "summary_html": "<h2>IA</h2>\n<p><em>No hay entradas relevantes de IA en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<p><strong>FreeCAD 1.0 → v26.3 lanzado, con ciclo de 3 releases anuales</strong><br />\nFreeCAD adopta un nuevo cadencio de lanzamientos (3 por año), señal de madurez del proyecto. Relevante para devs que integran CAD open source en pipelines de fabricación, robótica o generación de geometría 3D.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartados como ruido:</strong><br />\n- <strong>Disputa legal startup/CEO ($4.6M):</strong> Caso judicial sin impacto técnico práctico.<br />\n- <strong>Pelican en ASCII con <code>&lt;pre&gt;</code>:</strong> Curioso como experimento creativo, pero sin valor técnico aplicable.</p>\n</blockquote>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Nota editorial:</strong> Esta tanda de enlaces es muy escasa y de bajo valor técnico. Para obtener un resumen de mayor densidad informativa, se recomienda ampliar las fuentes RSS con feeds como <em>The Pragmatic Engineer</em>, <em>lobste.rs</em>, <em>changelog.com</em> o los blogs técnicos de Anthropic, OpenAI, Google DeepMind y similares.</p>\n</blockquote>",
-  "items_count": 3,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:19:53",
+  "summary_markdown": "## IA\n\n### 🔐 SSH post-cuántico en Hugging Face Hub\n**Qué es:** Hugging Face ha habilitado criptografía post-cuántica (ML-KEM / Kyber) en las conexiones SSH del Hub, combinando algoritmos clásicos (ECDH) con resistentes a computación cuántica.\n**Por qué importa:** Si usas `git` o `huggingface-cli` con SSH para subir/bajar modelos, tu canal ya es más robusto frente a amenazas futuras. No requiere acción inmediata, pero conviene verificar que tu cliente OpenSSH sea ≥ 9.0 para aprovechar el híbrido.\n`[Útil]`\n\n---\n\n### 🧪 Harness Adapters — evaluación de LLMs más accesible\n**Qué es:** `lm-evaluation-harness` (EleutherAI) ahora soporta *adapters* nativos, permitiendo evaluar modelos fine-tuneados (LoRA, QLoRA, etc.) directamente sin fusionar pesos.\n**Por qué importa:** Elimina un paso manual crítico en pipelines de evaluación. Puedes benchmarkear variantes de un mismo modelo base con distintos adapters en una sola ejecución, ahorrando tiempo y VRAM.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n### 🧵 Neural Deformable Optimizer — solver aprendido para simulación de telas\n**Qué es:** Investigación que sustituye solvers iterativos clásicos en simulación física de telas por una red neuronal entrenada como optimizador.\n**Por qué importa:** Relevante para devs de motores gráficos, videojuegos o simulación física. El enfoque *learned solver* converge más rápido que métodos numéricos tradicionales, con potencial para tiempo real.\n`[Útil]`\n\n---\n\n### 🐘 Postbird — cliente GUI ligero para PostgreSQL\n**Qué es:** Cliente de escritorio open-source para Postgres (Mac/Linux/Windows), alternativa liviana a DBeaver o TablePlus.\n**Por qué importa:** Cero configuración, multiplataforma y sin bloatware. Útil para devs que necesitan inspeccionar esquemas o correr queries ad-hoc rápidamente sin montar un entorno pesado.\n`[Útil]`\n\n---\n\n### 🤖 GitHub Copilot Fusion — #1 en coding agents a 1/3 del coste\n**Qué es:** GitHub anuncia que Copilot Fusion lidera benchmarks de agentes de código (SWE-bench y similares) con un coste por tarea significativamente menor que competidores directos (Cursor, Devin, etc.).\n**Por qué importa:** Si ya usas Copilot en tu organización, el salto a capacidades agénticas (edición multi-archivo, ejecución de tests, PRs autónomos) se vuelve más justificable económicamente. Cambia el cálculo ROI frente a herramientas independientes.\n`[Alto impacto]`\n\n---\n\n> **Descartado:** oferta de empleo de Zeit AI — ruido de reclutamiento sin contenido técnico accionable.",
+  "summary_html": "<h2>IA</h2>\n<h3>🔐 SSH post-cuántico en Hugging Face Hub</h3>\n<p><strong>Qué es:</strong> Hugging Face ha habilitado criptografía post-cuántica (ML-KEM / Kyber) en las conexiones SSH del Hub, combinando algoritmos clásicos (ECDH) con resistentes a computación cuántica.<br />\n<strong>Por qué importa:</strong> Si usas <code>git</code> o <code>huggingface-cli</code> con SSH para subir/bajar modelos, tu canal ya es más robusto frente a amenazas futuras. No requiere acción inmediata, pero conviene verificar que tu cliente OpenSSH sea ≥ 9.0 para aprovechar el híbrido.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🧪 Harness Adapters — evaluación de LLMs más accesible</h3>\n<p><strong>Qué es:</strong> <code>lm-evaluation-harness</code> (EleutherAI) ahora soporta <em>adapters</em> nativos, permitiendo evaluar modelos fine-tuneados (LoRA, QLoRA, etc.) directamente sin fusionar pesos.<br />\n<strong>Por qué importa:</strong> Elimina un paso manual crítico en pipelines de evaluación. Puedes benchmarkear variantes de un mismo modelo base con distintos adapters en una sola ejecución, ahorrando tiempo y VRAM.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🧵 Neural Deformable Optimizer — solver aprendido para simulación de telas</h3>\n<p><strong>Qué es:</strong> Investigación que sustituye solvers iterativos clásicos en simulación física de telas por una red neuronal entrenada como optimizador.<br />\n<strong>Por qué importa:</strong> Relevante para devs de motores gráficos, videojuegos o simulación física. El enfoque <em>learned solver</em> converge más rápido que métodos numéricos tradicionales, con potencial para tiempo real.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🐘 Postbird — cliente GUI ligero para PostgreSQL</h3>\n<p><strong>Qué es:</strong> Cliente de escritorio open-source para Postgres (Mac/Linux/Windows), alternativa liviana a DBeaver o TablePlus.<br />\n<strong>Por qué importa:</strong> Cero configuración, multiplataforma y sin bloatware. Útil para devs que necesitan inspeccionar esquemas o correr queries ad-hoc rápidamente sin montar un entorno pesado.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🤖 GitHub Copilot Fusion — #1 en coding agents a 1/3 del coste</h3>\n<p><strong>Qué es:</strong> GitHub anuncia que Copilot Fusion lidera benchmarks de agentes de código (SWE-bench y similares) con un coste por tarea significativamente menor que competidores directos (Cursor, Devin, etc.).<br />\n<strong>Por qué importa:</strong> Si ya usas Copilot en tu organización, el salto a capacidades agénticas (edición multi-archivo, ejecución de tests, PRs autónomos) se vuelve más justificable económicamente. Cambia el cálculo ROI frente a herramientas independientes.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> oferta de empleo de Zeit AI — ruido de reclutamiento sin contenido técnico accionable.</p>\n</blockquote>",
+  "items_count": 6,
   "items": [
     {
-      "source": "Hacker News",
-      "category": "Dev",
-      "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
-      "link": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Post-quantum SSH on the Hub",
+      "link": "https://huggingface.co/blog/ssh-post-quantum"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Harness Adapters for All, Now!",
+      "link": "https://huggingface.co/blog/harness-adapters-for-all"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "link": "https://chetaslua.github.io/pelican-ride/"
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "link": "https://zhoujingyu.com/nedo/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "link": "https://postbirdapp.com/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
     }
   ]
 }
