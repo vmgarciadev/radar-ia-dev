@@ -1,45 +1,69 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:19:53",
-  "summary_markdown": "## IA\n\n### 🔐 SSH post-cuántico en Hugging Face Hub\n**Qué es:** Hugging Face ha habilitado criptografía post-cuántica (ML-KEM / Kyber) en las conexiones SSH del Hub, combinando algoritmos clásicos (ECDH) con resistentes a computación cuántica.\n**Por qué importa:** Si usas `git` o `huggingface-cli` con SSH para subir/bajar modelos, tu canal ya es más robusto frente a amenazas futuras. No requiere acción inmediata, pero conviene verificar que tu cliente OpenSSH sea ≥ 9.0 para aprovechar el híbrido.\n`[Útil]`\n\n---\n\n### 🧪 Harness Adapters — evaluación de LLMs más accesible\n**Qué es:** `lm-evaluation-harness` (EleutherAI) ahora soporta *adapters* nativos, permitiendo evaluar modelos fine-tuneados (LoRA, QLoRA, etc.) directamente sin fusionar pesos.\n**Por qué importa:** Elimina un paso manual crítico en pipelines de evaluación. Puedes benchmarkear variantes de un mismo modelo base con distintos adapters en una sola ejecución, ahorrando tiempo y VRAM.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n### 🧵 Neural Deformable Optimizer — solver aprendido para simulación de telas\n**Qué es:** Investigación que sustituye solvers iterativos clásicos en simulación física de telas por una red neuronal entrenada como optimizador.\n**Por qué importa:** Relevante para devs de motores gráficos, videojuegos o simulación física. El enfoque *learned solver* converge más rápido que métodos numéricos tradicionales, con potencial para tiempo real.\n`[Útil]`\n\n---\n\n### 🐘 Postbird — cliente GUI ligero para PostgreSQL\n**Qué es:** Cliente de escritorio open-source para Postgres (Mac/Linux/Windows), alternativa liviana a DBeaver o TablePlus.\n**Por qué importa:** Cero configuración, multiplataforma y sin bloatware. Útil para devs que necesitan inspeccionar esquemas o correr queries ad-hoc rápidamente sin montar un entorno pesado.\n`[Útil]`\n\n---\n\n### 🤖 GitHub Copilot Fusion — #1 en coding agents a 1/3 del coste\n**Qué es:** GitHub anuncia que Copilot Fusion lidera benchmarks de agentes de código (SWE-bench y similares) con un coste por tarea significativamente menor que competidores directos (Cursor, Devin, etc.).\n**Por qué importa:** Si ya usas Copilot en tu organización, el salto a capacidades agénticas (edición multi-archivo, ejecución de tests, PRs autónomos) se vuelve más justificable económicamente. Cambia el cálculo ROI frente a herramientas independientes.\n`[Alto impacto]`\n\n---\n\n> **Descartado:** oferta de empleo de Zeit AI — ruido de reclutamiento sin contenido técnico accionable.",
-  "summary_html": "<h2>IA</h2>\n<h3>🔐 SSH post-cuántico en Hugging Face Hub</h3>\n<p><strong>Qué es:</strong> Hugging Face ha habilitado criptografía post-cuántica (ML-KEM / Kyber) en las conexiones SSH del Hub, combinando algoritmos clásicos (ECDH) con resistentes a computación cuántica.<br />\n<strong>Por qué importa:</strong> Si usas <code>git</code> o <code>huggingface-cli</code> con SSH para subir/bajar modelos, tu canal ya es más robusto frente a amenazas futuras. No requiere acción inmediata, pero conviene verificar que tu cliente OpenSSH sea ≥ 9.0 para aprovechar el híbrido.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🧪 Harness Adapters — evaluación de LLMs más accesible</h3>\n<p><strong>Qué es:</strong> <code>lm-evaluation-harness</code> (EleutherAI) ahora soporta <em>adapters</em> nativos, permitiendo evaluar modelos fine-tuneados (LoRA, QLoRA, etc.) directamente sin fusionar pesos.<br />\n<strong>Por qué importa:</strong> Elimina un paso manual crítico en pipelines de evaluación. Puedes benchmarkear variantes de un mismo modelo base con distintos adapters en una sola ejecución, ahorrando tiempo y VRAM.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🧵 Neural Deformable Optimizer — solver aprendido para simulación de telas</h3>\n<p><strong>Qué es:</strong> Investigación que sustituye solvers iterativos clásicos en simulación física de telas por una red neuronal entrenada como optimizador.<br />\n<strong>Por qué importa:</strong> Relevante para devs de motores gráficos, videojuegos o simulación física. El enfoque <em>learned solver</em> converge más rápido que métodos numéricos tradicionales, con potencial para tiempo real.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🐘 Postbird — cliente GUI ligero para PostgreSQL</h3>\n<p><strong>Qué es:</strong> Cliente de escritorio open-source para Postgres (Mac/Linux/Windows), alternativa liviana a DBeaver o TablePlus.<br />\n<strong>Por qué importa:</strong> Cero configuración, multiplataforma y sin bloatware. Útil para devs que necesitan inspeccionar esquemas o correr queries ad-hoc rápidamente sin montar un entorno pesado.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🤖 GitHub Copilot Fusion — #1 en coding agents a 1/3 del coste</h3>\n<p><strong>Qué es:</strong> GitHub anuncia que Copilot Fusion lidera benchmarks de agentes de código (SWE-bench y similares) con un coste por tarea significativamente menor que competidores directos (Cursor, Devin, etc.).<br />\n<strong>Por qué importa:</strong> Si ya usas Copilot en tu organización, el salto a capacidades agénticas (edición multi-archivo, ejecución de tests, PRs autónomos) se vuelve más justificable económicamente. Cambia el cálculo ROI frente a herramientas independientes.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> oferta de empleo de Zeit AI — ruido de reclutamiento sin contenido técnico accionable.</p>\n</blockquote>",
-  "items_count": 6,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:55:40",
+  "summary_markdown": "## IA\n\n### SPECTER3: Embeddings especializados para ciencia y patentes\n**Qué es:** Allen AI publica SPECTER3, un nuevo modelo de embeddings optimizado para recuperación de información en dominios científicos y de patentes, disponible en Hugging Face.\n**Por qué importa:** Si construyes sistemas RAG, búsqueda semántica o herramientas de investigación, este modelo supera a embeddings genéricos en textos técnicos y académicos. Drop-in replacement con mayor precisión en dominio especializado.\n`[Alto impacto]`\n\n---\n\n### OpenAI + Codex para respuesta a vulnerabilidades críticas\n**Qué es:** OpenAI describe cómo usa Codex para escalar y coordinar la respuesta a vulnerabilidades de seguridad de forma automatizada.\n**Por qué importa:** Muestra un caso de uso real y concreto de LLMs en pipelines de seguridad ofensiva/defensiva, con implicaciones para equipos de AppSec que buscan automatizar triaje de CVEs.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartado:** Los posts de Millennium y Perplexity son casos de éxito comerciales de OpenAI sin contenido técnico accionable.\n\n---\n\n## Dev / Ingeniería\n\n### Python 3.15.3 y 3.14.11 disponibles\n**Qué es:** Releases de mantenimiento/seguridad para las ramas activas de Python.\n**Por qué importa:** Contienen correcciones de seguridad. Actualización obligatoria en entornos de producción. Revisar changelog antes de desplegar si usas APIs internas del intérprete.\n`[Alto impacto]`\n\n---\n\n### `gh secure`: auditoría de seguridad de repositorios en 2 minutos\n**Qué es:** Nueva extensión oficial de GitHub CLI que escanea un repositorio e identifica configuraciones inseguras (secretos expuestos, permisos, dependencias, etc.) en un solo comando.\n**Por qué importa:** Reduce a cero la fricción para hacer un audit rápido de seguridad sin salir del terminal. Ideal para integrar en onboarding de proyectos o CI.\n`[Alto impacto]`\n\n---\n\n### Daemonless.io: +160 contenedores OCI nativos para FreeBSD\n**Qué es:** Repositorio de imágenes OCI construidas nativamente para FreeBSD, sin necesidad de daemon Docker.\n**Por qué importa:** Elimina uno de los mayores obstáculos para adoptar FreeBSD/jails en infraestructura moderna. Relevante si trabajas con entornos BSD o buscas alternativas a Linux en producción.\n`[Útil]`\n\n---\n\n### Cloudflare AI Discovery: visibilidad para sitios en crawlers de IA\n**Qué es:** Cloudflare lanza herramientas para que los sitios puedan configurar cómo son indexados (o no) por bots de IA como GPTBot, Amazonbot, etc.\n**Por qué importa:** Control granular sobre qué contenido tuyo entra en datasets de entrenamiento o en RAG de terceros. Crítico para productos con contenido propietario o licenciado.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartados:**\n> - **Intel 8087 logaritmos** → Interesante arqueología de hardware, sin aplicación práctica inmediata.\n> - **Kodak microfilm** → Noticia corporativa de preservación de datos físicos, sin relevancia directa para devs de software.",
+  "summary_html": "<h2>IA</h2>\n<h3>SPECTER3: Embeddings especializados para ciencia y patentes</h3>\n<p><strong>Qué es:</strong> Allen AI publica SPECTER3, un nuevo modelo de embeddings optimizado para recuperación de información en dominios científicos y de patentes, disponible en Hugging Face.<br />\n<strong>Por qué importa:</strong> Si construyes sistemas RAG, búsqueda semántica o herramientas de investigación, este modelo supera a embeddings genéricos en textos técnicos y académicos. Drop-in replacement con mayor precisión en dominio especializado.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>OpenAI + Codex para respuesta a vulnerabilidades críticas</h3>\n<p><strong>Qué es:</strong> OpenAI describe cómo usa Codex para escalar y coordinar la respuesta a vulnerabilidades de seguridad de forma automatizada.<br />\n<strong>Por qué importa:</strong> Muestra un caso de uso real y concreto de LLMs en pipelines de seguridad ofensiva/defensiva, con implicaciones para equipos de AppSec que buscan automatizar triaje de CVEs.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartado:</strong> Los posts de Millennium y Perplexity son casos de éxito comerciales de OpenAI sin contenido técnico accionable.</p>\n</blockquote>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Python 3.15.3 y 3.14.11 disponibles</h3>\n<p><strong>Qué es:</strong> Releases de mantenimiento/seguridad para las ramas activas de Python.<br />\n<strong>Por qué importa:</strong> Contienen correcciones de seguridad. Actualización obligatoria en entornos de producción. Revisar changelog antes de desplegar si usas APIs internas del intérprete.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3><code>gh secure</code>: auditoría de seguridad de repositorios en 2 minutos</h3>\n<p><strong>Qué es:</strong> Nueva extensión oficial de GitHub CLI que escanea un repositorio e identifica configuraciones inseguras (secretos expuestos, permisos, dependencias, etc.) en un solo comando.<br />\n<strong>Por qué importa:</strong> Reduce a cero la fricción para hacer un audit rápido de seguridad sin salir del terminal. Ideal para integrar en onboarding de proyectos o CI.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Daemonless.io: +160 contenedores OCI nativos para FreeBSD</h3>\n<p><strong>Qué es:</strong> Repositorio de imágenes OCI construidas nativamente para FreeBSD, sin necesidad de daemon Docker.<br />\n<strong>Por qué importa:</strong> Elimina uno de los mayores obstáculos para adoptar FreeBSD/jails en infraestructura moderna. Relevante si trabajas con entornos BSD o buscas alternativas a Linux en producción.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Cloudflare AI Discovery: visibilidad para sitios en crawlers de IA</h3>\n<p><strong>Qué es:</strong> Cloudflare lanza herramientas para que los sitios puedan configurar cómo son indexados (o no) por bots de IA como GPTBot, Amazonbot, etc.<br />\n<strong>Por qué importa:</strong> Control granular sobre qué contenido tuyo entra en datasets de entrenamiento o en RAG de terceros. Crítico para productos con contenido propietario o licenciado.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartados:</strong><br />\n- <strong>Intel 8087 logaritmos</strong> → Interesante arqueología de hardware, sin aplicación práctica inmediata.<br />\n- <strong>Kodak microfilm</strong> → Noticia corporativa de preservación de datos físicos, sin relevancia directa para devs de software.</p>\n</blockquote>",
+  "items_count": 10,
   "items": [
     {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
       "source": "Hugging Face Blog",
       "category": "AI",
-      "title": "Post-quantum SSH on the Hub",
-      "link": "https://huggingface.co/blog/ssh-post-quantum"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Harness Adapters for All, Now!",
-      "link": "https://huggingface.co/blog/harness-adapters-for-all"
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "link": "https://zhoujingyu.com/nedo/"
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-      "link": "https://postbirdapp.com/"
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/"
+    },
+    {
+      "source": "Python Insider",
+      "category": "Dev",
+      "title": "Python 3.15.3 and 3.14.11 are out",
+      "link": "https://blog.python.org/2026/12/python-3153-31411/"
     },
     {
       "source": "GitHub Blog",
       "category": "Dev",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Making sites using Cloudflare easier to find",
+      "link": "https://blog.cloudflare.com/ai-discovery/"
     }
   ]
 }

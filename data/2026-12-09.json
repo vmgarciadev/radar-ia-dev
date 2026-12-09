@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:55:40",
+  "summary_markdown": "## IA\n\n### SPECTER3: Embeddings especializados para ciencia y patentes\n**Qué es:** Allen AI publica SPECTER3, un nuevo modelo de embeddings optimizado para recuperación de información en dominios científicos y de patentes, disponible en Hugging Face.\n**Por qué importa:** Si construyes sistemas RAG, búsqueda semántica o herramientas de investigación, este modelo supera a embeddings genéricos en textos técnicos y académicos. Drop-in replacement con mayor precisión en dominio especializado.\n`[Alto impacto]`\n\n---\n\n### OpenAI + Codex para respuesta a vulnerabilidades críticas\n**Qué es:** OpenAI describe cómo usa Codex para escalar y coordinar la respuesta a vulnerabilidades de seguridad de forma automatizada.\n**Por qué importa:** Muestra un caso de uso real y concreto de LLMs en pipelines de seguridad ofensiva/defensiva, con implicaciones para equipos de AppSec que buscan automatizar triaje de CVEs.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartado:** Los posts de Millennium y Perplexity son casos de éxito comerciales de OpenAI sin contenido técnico accionable.\n\n---\n\n## Dev / Ingeniería\n\n### Python 3.15.3 y 3.14.11 disponibles\n**Qué es:** Releases de mantenimiento/seguridad para las ramas activas de Python.\n**Por qué importa:** Contienen correcciones de seguridad. Actualización obligatoria en entornos de producción. Revisar changelog antes de desplegar si usas APIs internas del intérprete.\n`[Alto impacto]`\n\n---\n\n### `gh secure`: auditoría de seguridad de repositorios en 2 minutos\n**Qué es:** Nueva extensión oficial de GitHub CLI que escanea un repositorio e identifica configuraciones inseguras (secretos expuestos, permisos, dependencias, etc.) en un solo comando.\n**Por qué importa:** Reduce a cero la fricción para hacer un audit rápido de seguridad sin salir del terminal. Ideal para integrar en onboarding de proyectos o CI.\n`[Alto impacto]`\n\n---\n\n### Daemonless.io: +160 contenedores OCI nativos para FreeBSD\n**Qué es:** Repositorio de imágenes OCI construidas nativamente para FreeBSD, sin necesidad de daemon Docker.\n**Por qué importa:** Elimina uno de los mayores obstáculos para adoptar FreeBSD/jails en infraestructura moderna. Relevante si trabajas con entornos BSD o buscas alternativas a Linux en producción.\n`[Útil]`\n\n---\n\n### Cloudflare AI Discovery: visibilidad para sitios en crawlers de IA\n**Qué es:** Cloudflare lanza herramientas para que los sitios puedan configurar cómo son indexados (o no) por bots de IA como GPTBot, Amazonbot, etc.\n**Por qué importa:** Control granular sobre qué contenido tuyo entra en datasets de entrenamiento o en RAG de terceros. Crítico para productos con contenido propietario o licenciado.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartados:**\n> - **Intel 8087 logaritmos** → Interesante arqueología de hardware, sin aplicación práctica inmediata.\n> - **Kodak microfilm** → Noticia corporativa de preservación de datos físicos, sin relevancia directa para devs de software.",
+  "summary_html": "<h2>IA</h2>\n<h3>SPECTER3: Embeddings especializados para ciencia y patentes</h3>\n<p><strong>Qué es:</strong> Allen AI publica SPECTER3, un nuevo modelo de embeddings optimizado para recuperación de información en dominios científicos y de patentes, disponible en Hugging Face.<br />\n<strong>Por qué importa:</strong> Si construyes sistemas RAG, búsqueda semántica o herramientas de investigación, este modelo supera a embeddings genéricos en textos técnicos y académicos. Drop-in replacement con mayor precisión en dominio especializado.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>OpenAI + Codex para respuesta a vulnerabilidades críticas</h3>\n<p><strong>Qué es:</strong> OpenAI describe cómo usa Codex para escalar y coordinar la respuesta a vulnerabilidades de seguridad de forma automatizada.<br />\n<strong>Por qué importa:</strong> Muestra un caso de uso real y concreto de LLMs en pipelines de seguridad ofensiva/defensiva, con implicaciones para equipos de AppSec que buscan automatizar triaje de CVEs.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartado:</strong> Los posts de Millennium y Perplexity son casos de éxito comerciales de OpenAI sin contenido técnico accionable.</p>\n</blockquote>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Python 3.15.3 y 3.14.11 disponibles</h3>\n<p><strong>Qué es:</strong> Releases de mantenimiento/seguridad para las ramas activas de Python.<br />\n<strong>Por qué importa:</strong> Contienen correcciones de seguridad. Actualización obligatoria en entornos de producción. Revisar changelog antes de desplegar si usas APIs internas del intérprete.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3><code>gh secure</code>: auditoría de seguridad de repositorios en 2 minutos</h3>\n<p><strong>Qué es:</strong> Nueva extensión oficial de GitHub CLI que escanea un repositorio e identifica configuraciones inseguras (secretos expuestos, permisos, dependencias, etc.) en un solo comando.<br />\n<strong>Por qué importa:</strong> Reduce a cero la fricción para hacer un audit rápido de seguridad sin salir del terminal. Ideal para integrar en onboarding de proyectos o CI.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Daemonless.io: +160 contenedores OCI nativos para FreeBSD</h3>\n<p><strong>Qué es:</strong> Repositorio de imágenes OCI construidas nativamente para FreeBSD, sin necesidad de daemon Docker.<br />\n<strong>Por qué importa:</strong> Elimina uno de los mayores obstáculos para adoptar FreeBSD/jails en infraestructura moderna. Relevante si trabajas con entornos BSD o buscas alternativas a Linux en producción.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Cloudflare AI Discovery: visibilidad para sitios en crawlers de IA</h3>\n<p><strong>Qué es:</strong> Cloudflare lanza herramientas para que los sitios puedan configurar cómo son indexados (o no) por bots de IA como GPTBot, Amazonbot, etc.<br />\n<strong>Por qué importa:</strong> Control granular sobre qué contenido tuyo entra en datasets de entrenamiento o en RAG de terceros. Crítico para productos con contenido propietario o licenciado.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartados:</strong><br />\n- <strong>Intel 8087 logaritmos</strong> → Interesante arqueología de hardware, sin aplicación práctica inmediata.<br />\n- <strong>Kodak microfilm</strong> → Noticia corporativa de preservación de datos físicos, sin relevancia directa para devs de software.</p>\n</blockquote>",
+  "items_count": 10,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "link": "https://daemonless.io/"
+    },
+    {
+      "source": "Python Insider",
+      "category": "Dev",
+      "title": "Python 3.15.3 and 3.14.11 are out",
+      "link": "https://blog.python.org/2026/12/python-3153-31411/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Secure your repository in two minutes with gh secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Making sites using Cloudflare easier to find",
+      "link": "https://blog.cloudflare.com/ai-discovery/"
+    }
+  ]
+}
