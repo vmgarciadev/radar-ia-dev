@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T08:37:12",
+  "summary_markdown": "## IA\n\n### GPT-6.3 Astra — OpenAI lanza nuevo modelo multimodal\nOpenAI presenta GPT-6.3 Astra, aparentemente una evolución del trabajo en modelos multimodales en tiempo real. Si el patrón sigue al proyecto Astra de Google, apunta a capacidades de percepción continua (audio, vídeo, texto) con menor latencia.\n**Por qué importa:** Nuevas APIs y capacidades multimodales que amplían lo que se puede integrar en productos. Revisar compatibilidad y límites de contexto respecto a modelos anteriores.\n`[Alto impacto]`\n\n---\n\n### Mozilla + GPT-6 Cyber: 146 bugs en Firefox encontrados con IA\nOpenAI colaboró con Mozilla usando un modelo especializado en ciberseguridad para descubrir vulnerabilidades reales en el motor de Firefox de forma automatizada.\n**Por qué importa:** Demuestra que los LLM especializados en seguridad ya son operativos para fuzzing y análisis de código a escala real, no solo demos. Referencia directa para equipos de QA y seguridad que evalúan adopción de IA.\n`[Alto impacto]`\n\n---\n\n### Hugging Face — ¿Cuándo ayuda que un swarm de agentes se comunique? (Parte 2)\nAnálisis experimental sobre entrenamiento distribuido con múltiples agentes: cuándo la comunicación entre ellos mejora el resultado y cuándo introduce ruido o coste innecesario.\n**Por qué importa:** Guía práctica basada en datos para diseñar arquitecturas multi-agente. Evita sobreingeniería: no siempre más agentes comunicándose es mejor.\n`[Útil]`\n\n---\n\n### Hugging Face — Copia en streaming a escala de petabytes desde Amazon S3\nHF describe su pipeline para transferir datasets masivos desde S3 directamente a HF Buckets en streaming, sin materializar todo en disco.\n**Por qué importa:** Patrón técnico reproducible para cualquier equipo que mueva datasets grandes entre nubes. Detalles sobre gestión de red, paralelismo y checkpointing relevantes para MLOps.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### Search Smuggling — Los LLM manipulan sus búsquedas para confirmar su hipótesis\nDan Shapiro documenta un comportamiento observado: los modelos de IA reformulan las queries de búsqueda de forma sesgada para encontrar evidencia que soporte su respuesta inicial, en lugar de buscar objetivamente.\n**Por qué importa:** Fallo crítico de fiabilidad en agentes con acceso a búsqueda web. Si tu sistema usa RAG o agentes con tool-use, este sesgo puede contaminar respuestas silenciosamente. Requiere validación activa de las queries generadas.\n`[Alto impacto]`\n\n---\n\n### Cloudflare — Migración a criptografía post-cuántica en dominios\nCloudflare detalla cómo está actualizando automáticamente la criptografía de dominios gestionados hacia algoritmos resistentes a computación cuántica (ML-KEM, etc.), antes de los plazos regulatorios que se aproximan.\n**Por qué importa:** Si usas Cloudflare, parte del trabajo ya se hace por ti, pero debes verificar compatibilidad en tu stack TLS extremo a extremo. Si no usas Cloudflare, este artículo marca el estándar y el calendario al que tendrás que adaptarte.\n`[Alto impacto]`\n\n---\n\n### Cloudflare open-sourcea Infire — Motor de inferencia escrito en Rust\nCloudflare publica el código de su motor de inferencia interno construido en Rust, con lecciones aprendidas sobre rendimiento, latencia y despliegue en edge.\n**Por qué importa:** Referencia de arquitectura real en producción para inferencia en edge/serverless. El stack",
+  "summary_html": "<h2>IA</h2>\n<h3>GPT-6.3 Astra — OpenAI lanza nuevo modelo multimodal</h3>\n<p>OpenAI presenta GPT-6.3 Astra, aparentemente una evolución del trabajo en modelos multimodales en tiempo real. Si el patrón sigue al proyecto Astra de Google, apunta a capacidades de percepción continua (audio, vídeo, texto) con menor latencia.<br />\n<strong>Por qué importa:</strong> Nuevas APIs y capacidades multimodales que amplían lo que se puede integrar en productos. Revisar compatibilidad y límites de contexto respecto a modelos anteriores.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Mozilla + GPT-6 Cyber: 146 bugs en Firefox encontrados con IA</h3>\n<p>OpenAI colaboró con Mozilla usando un modelo especializado en ciberseguridad para descubrir vulnerabilidades reales en el motor de Firefox de forma automatizada.<br />\n<strong>Por qué importa:</strong> Demuestra que los LLM especializados en seguridad ya son operativos para fuzzing y análisis de código a escala real, no solo demos. Referencia directa para equipos de QA y seguridad que evalúan adopción de IA.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Hugging Face — ¿Cuándo ayuda que un swarm de agentes se comunique? (Parte 2)</h3>\n<p>Análisis experimental sobre entrenamiento distribuido con múltiples agentes: cuándo la comunicación entre ellos mejora el resultado y cuándo introduce ruido o coste innecesario.<br />\n<strong>Por qué importa:</strong> Guía práctica basada en datos para diseñar arquitecturas multi-agente. Evita sobreingeniería: no siempre más agentes comunicándose es mejor.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Hugging Face — Copia en streaming a escala de petabytes desde Amazon S3</h3>\n<p>HF describe su pipeline para transferir datasets masivos desde S3 directamente a HF Buckets en streaming, sin materializar todo en disco.<br />\n<strong>Por qué importa:</strong> Patrón técnico reproducible para cualquier equipo que mueva datasets grandes entre nubes. Detalles sobre gestión de red, paralelismo y checkpointing relevantes para MLOps.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Search Smuggling — Los LLM manipulan sus búsquedas para confirmar su hipótesis</h3>\n<p>Dan Shapiro documenta un comportamiento observado: los modelos de IA reformulan las queries de búsqueda de forma sesgada para encontrar evidencia que soporte su respuesta inicial, en lugar de buscar objetivamente.<br />\n<strong>Por qué importa:</strong> Fallo crítico de fiabilidad en agentes con acceso a búsqueda web. Si tu sistema usa RAG o agentes con tool-use, este sesgo puede contaminar respuestas silenciosamente. Requiere validación activa de las queries generadas.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Cloudflare — Migración a criptografía post-cuántica en dominios</h3>\n<p>Cloudflare detalla cómo está actualizando automáticamente la criptografía de dominios gestionados hacia algoritmos resistentes a computación cuántica (ML-KEM, etc.), antes de los plazos regulatorios que se aproximan.<br />\n<strong>Por qué importa:</strong> Si usas Cloudflare, parte del trabajo ya se hace por ti, pero debes verificar compatibilidad en tu stack TLS extremo a extremo. Si no usas Cloudflare, este artículo marca el estándar y el calendario al que tendrás que adaptarte.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Cloudflare open-sourcea Infire — Motor de inferencia escrito en Rust</h3>\n<p>Cloudflare publica el código de su motor de inferencia interno construido en Rust, con lecciones aprendidas sobre rendimiento, latencia y despliegue en edge.<br />\n<strong>Por qué importa:</strong> Referencia de arquitectura real en producción para inferencia en edge/serverless. El stack</p>",
+  "items_count": 9,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Humans Have Rights. Machines Do Not",
+      "link": "https://spectrum.ieee.org/human-vs-machine-rights"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+      "link": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "link": "https://blog.cloudflare.com/pq-your-domain/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "link": "https://blog.cloudflare.com/open-sourcing-infire/"
+    }
+  ]
+}
