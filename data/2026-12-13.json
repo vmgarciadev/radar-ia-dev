@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:51:42",
+  "summary_markdown": "## IA\n\n*No se encontraron enlaces relacionados con IA en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n- **Safe C/C++ con verificación en tiempo de compilación**\n  [`safe-c-project.github.io`]\n  Propuesta/toolchain que añade garantías de *memory safety* a C y C++ verificadas en compilación, sin abandonar el ecosistema existente. Relevante porque ataca directamente la causa nº1 de CVEs en software crítico, con una alternativa menos disruptiva que migrar a Rust. `[Alto impacto]`\n\n- **Oxford Handbooks (colección académica)**\n  [`global.oup.com`]\n  Colección de handbooks académicos de Oxford. Sin contexto adicional del post de HN que lo enlazó, parece un recurso de referencia general, no técnico-práctico. Poco accionable para el día a día. `[Útil]`\n\n- **OriDomi – dobla el DOM como papel**\n  [`oridomi.dmotz.net`]\n  Librería JavaScript para crear efectos visuales de plegado sobre elementos del DOM (tipo origami). Curioso para efectos UI creativos, pero de nicho muy específico y uso poco frecuente en producción. `[Útil]`\n\n---\n\n> ⚠️ **Nota editorial:** La lista es corta y heterogénea. El ítem con mayor señal técnica real es el proyecto **Safe C/C++**. Los otros dos son recursos de bajo impacto práctico inmediato o ruido sin contexto suficiente.",
+  "summary_html": "<h2>IA</h2>\n<p><em>No se encontraron enlaces relacionados con IA en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li>\n<p><strong>Safe C/C++ con verificación en tiempo de compilación</strong><br />\n  [<code>safe-c-project.github.io</code>]<br />\n  Propuesta/toolchain que añade garantías de <em>memory safety</em> a C y C++ verificadas en compilación, sin abandonar el ecosistema existente. Relevante porque ataca directamente la causa nº1 de CVEs en software crítico, con una alternativa menos disruptiva que migrar a Rust. <code>[Alto impacto]</code></p>\n</li>\n<li>\n<p><strong>Oxford Handbooks (colección académica)</strong><br />\n  [<code>global.oup.com</code>]<br />\n  Colección de handbooks académicos de Oxford. Sin contexto adicional del post de HN que lo enlazó, parece un recurso de referencia general, no técnico-práctico. Poco accionable para el día a día. <code>[Útil]</code></p>\n</li>\n<li>\n<p><strong>OriDomi – dobla el DOM como papel</strong><br />\n  [<code>oridomi.dmotz.net</code>]<br />\n  Librería JavaScript para crear efectos visuales de plegado sobre elementos del DOM (tipo origami). Curioso para efectos UI creativos, pero de nicho muy específico y uso poco frecuente en producción. <code>[Útil]</code></p>\n</li>\n</ul>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Nota editorial:</strong> La lista es corta y heterogénea. El ítem con mayor señal técnica real es el proyecto <strong>Safe C/C++</strong>. Los otros dos son recursos de bajo impacto práctico inmediato o ruido sin contexto suficiente.</p>\n</blockquote>",
+  "items_count": 3,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Oxford Handbooks",
+      "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "OriDomi – fold the DOM like paper",
+      "link": "https://oridomi.dmotz.net/"
+    }
+  ]
+}
