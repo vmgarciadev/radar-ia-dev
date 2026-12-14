@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:24:54",
+  "summary_markdown": "## IA\n\n- **Jóvenes pierden interés en contenido generado por IA**\nUn informe de Kidscreen señala que la audiencia infantil/juvenil está rechazando activamente el contenido creado con IA. **Por qué importa:** señal de mercado relevante para quienes desarrollan productos de contenido o entretenimiento con IA generativa; la percepción de \"calidad artificial\" ya tiene coste de adopción real entre usuarios finales. `[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n- **Just Dashboard – Panel de control self-hosted para servidores Linux**\nProyecto open source que ofrece una UI web minimalista para monitorizar y gestionar un único servidor Linux sin dependencias externas pesadas. **Por qué importa:** alternativa ligera a Netdata o Grafana para casos simples; útil para homelabs, VPS personales o entornos donde no se justifica una solución de observabilidad completa. `[Útil]`\n\n---\n\n> **Descartado:** El enlace de disrupciones en Instagram/WhatsApp/Muse apunta a metastatus.com como incidente ya resuelto — sin valor técnico accionable.\n\n---\n\n**Nota editorial:** La muestra de hoy es muy reducida y de bajo impacto agregado. Para obtener más valor, considera ampliar las fuentes RSS con feeds como *The Pragmatic Engineer*, *TLDR Newsletter*, *Simon Willison's blog* o el feed oficial de *arXiv cs.AI*.",
+  "summary_html": "<h2>IA</h2>\n<ul>\n<li><strong>Jóvenes pierden interés en contenido generado por IA</strong><br />\nUn informe de Kidscreen señala que la audiencia infantil/juvenil está rechazando activamente el contenido creado con IA. <strong>Por qué importa:</strong> señal de mercado relevante para quienes desarrollan productos de contenido o entretenimiento con IA generativa; la percepción de \"calidad artificial\" ya tiene coste de adopción real entre usuarios finales. <code>[Útil]</code></li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li><strong>Just Dashboard – Panel de control self-hosted para servidores Linux</strong><br />\nProyecto open source que ofrece una UI web minimalista para monitorizar y gestionar un único servidor Linux sin dependencias externas pesadas. <strong>Por qué importa:</strong> alternativa ligera a Netdata o Grafana para casos simples; útil para homelabs, VPS personales o entornos donde no se justifica una solución de observabilidad completa. <code>[Útil]</code></li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El enlace de disrupciones en Instagram/WhatsApp/Muse apunta a metastatus.com como incidente ya resuelto — sin valor técnico accionable.</p>\n</blockquote>\n<hr />\n<p><strong>Nota editorial:</strong> La muestra de hoy es muy reducida y de bajo impacto agregado. Para obtener más valor, considera ampliar las fuentes RSS con feeds como <em>The Pragmatic Engineer</em>, <em>TLDR Newsletter</em>, <em>Simon Willison's blog</em> o el feed oficial de <em>arXiv cs.AI</em>.</p>",
+  "items_count": 3,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Disruptions on Instagram, WhatsApp, Muse – Resolved",
+      "link": "https://metastatus.com/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server",
+      "link": "https://github.com/JustDashboard/Just-Dashboard"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Young viewers are losing interest in AI-made content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+    }
+  ]
+}
