@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:42:50",
+  "summary_markdown": "## IA\n\n### 🔬 Kumo-Labs: Aprendizaje tabular en contexto para LLMs (NVIDIA + HuggingFace)\n**Qué es:** NVIDIA presenta un modelo de lenguaje especializado en datos tabulares que aplica *in-context learning* sin fine-tuning, directamente sobre tablas estructuradas.\n**Por qué importa:** Elimina la necesidad de entrenar modelos clásicos de ML para tareas tabulares comunes (clasificación, regresión). Potencialmente reemplaza pipelines de scikit-learn/XGBoost en prototipos rápidos.\n`[Alto impacto]`\n\n---\n\n### 🏗️ RAD-TFM: Foundation Models tabulares con adaptación de dominio (IBM Research)\n**Qué es:** IBM propone una arquitectura de *Tabular Foundation Model* robusta y adaptable a dominios específicos sin reentrenamiento completo.\n**Por qué importa:** Complementa a Kumo-Labs con un enfoque más riguroso para producción. Relevante si trabajas con datos heterogéneos en sectores como finanzas o salud.\n`[Alto impacto]`\n\n---\n\n### 🤖 ASH: Robot arm real desde una Jetson de 8 GB con habilidades aprendidas en simulación\n**Qué es:** Demostración de un brazo robótico físico controlado desde una Jetson Orin, con políticas de movimiento entrenadas en simulación y transferidas a hardware real (*sim-to-real*).\n**Por qué importa:** Prueba de concepto accesible de robótica edge con hardware consumer. Referencia directa para proyectos de automatización física con restricciones de cómputo.\n`[Útil]`\n\n---\n\n### 📊 AI use is accelerating — Enterprise AI in 2027 (OpenAI)\n**Qué es:** Informe de OpenAI sobre el estado de adopción de IA en empresas, con métricas de brecha entre early adopters y el resto.\n**Por qué importa:** Contiene señales sobre hacia dónde se mueven los presupuestos y casos de uso empresariales. Ruido estratégico moderado, pero útil para contextualizar decisiones de producto.\n`[Útil]`\n\n---\n\n### ⚠️ Descartados como ruido\n- **\"The Judgement Bubble\"** y **\"Dynamic Weird Machine Programming\"** (OpenAI): contenido especulativo/investigación sin aplicación práctica inmediata clara para devs.\n\n---\n\n## Dev / Ingeniería\n\n### 🐍 Python 3.16 alpha 3 disponible\n**Qué es:** Nueva alpha de Python 3.16, iteración del ciclo de desarrollo activo.\n**Por qué importa:** Momento ideal para testear compatibilidad de librerías y reportar bugs antes de que llegue a beta. Seguimiento obligatorio si mantienes paquetes públicos.\n`[Útil]`\n\n---\n\n### 🔒 Stable ABI para builds Free-Threaded (Python)\n**Qué es:** Python introduce una ABI estable (`abi3t`) para las builds sin GIL (*free-threaded*), permitiendo distribuir extensiones C binarias compatibles con múltiples versiones de Python sin GIL.\n**Por qué importa:** Punto de inflexión crítico para el ecosistema de extensiones C/Cython/Rust. Habilita la distribución de wheels sin-GIL de forma sostenible. Si publicas extensiones nativas, esto cambia tu estrategia de packaging.\n`[Alto impacto]`\n\n---\n\n### ⚡ Compresión lossless significativamente más rápida con LLMs (Voyage AI)\n**Qué es:** Investigación que demuestra cómo aprovechar las distribuciones de probabilidad de LLMs para acelerar compresión lossless de texto de forma sustancial.\n**Por qué importa",
+  "summary_html": "<h2>IA</h2>\n<h3>🔬 Kumo-Labs: Aprendizaje tabular en contexto para LLMs (NVIDIA + HuggingFace)</h3>\n<p><strong>Qué es:</strong> NVIDIA presenta un modelo de lenguaje especializado en datos tabulares que aplica <em>in-context learning</em> sin fine-tuning, directamente sobre tablas estructuradas.<br />\n<strong>Por qué importa:</strong> Elimina la necesidad de entrenar modelos clásicos de ML para tareas tabulares comunes (clasificación, regresión). Potencialmente reemplaza pipelines de scikit-learn/XGBoost en prototipos rápidos.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🏗️ RAD-TFM: Foundation Models tabulares con adaptación de dominio (IBM Research)</h3>\n<p><strong>Qué es:</strong> IBM propone una arquitectura de <em>Tabular Foundation Model</em> robusta y adaptable a dominios específicos sin reentrenamiento completo.<br />\n<strong>Por qué importa:</strong> Complementa a Kumo-Labs con un enfoque más riguroso para producción. Relevante si trabajas con datos heterogéneos en sectores como finanzas o salud.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🤖 ASH: Robot arm real desde una Jetson de 8 GB con habilidades aprendidas en simulación</h3>\n<p><strong>Qué es:</strong> Demostración de un brazo robótico físico controlado desde una Jetson Orin, con políticas de movimiento entrenadas en simulación y transferidas a hardware real (<em>sim-to-real</em>).<br />\n<strong>Por qué importa:</strong> Prueba de concepto accesible de robótica edge con hardware consumer. Referencia directa para proyectos de automatización física con restricciones de cómputo.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>📊 AI use is accelerating — Enterprise AI in 2027 (OpenAI)</h3>\n<p><strong>Qué es:</strong> Informe de OpenAI sobre el estado de adopción de IA en empresas, con métricas de brecha entre early adopters y el resto.<br />\n<strong>Por qué importa:</strong> Contiene señales sobre hacia dónde se mueven los presupuestos y casos de uso empresariales. Ruido estratégico moderado, pero útil para contextualizar decisiones de producto.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>⚠️ Descartados como ruido</h3>\n<ul>\n<li><strong>\"The Judgement Bubble\"</strong> y <strong>\"Dynamic Weird Machine Programming\"</strong> (OpenAI): contenido especulativo/investigación sin aplicación práctica inmediata clara para devs.</li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🐍 Python 3.16 alpha 3 disponible</h3>\n<p><strong>Qué es:</strong> Nueva alpha de Python 3.16, iteración del ciclo de desarrollo activo.<br />\n<strong>Por qué importa:</strong> Momento ideal para testear compatibilidad de librerías y reportar bugs antes de que llegue a beta. Seguimiento obligatorio si mantienes paquetes públicos.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🔒 Stable ABI para builds Free-Threaded (Python)</h3>\n<p><strong>Qué es:</strong> Python introduce una ABI estable (<code>abi3t</code>) para las builds sin GIL (<em>free-threaded</em>), permitiendo distribuir extensiones C binarias compatibles con múltiples versiones de Python sin GIL.<br />\n<strong>Por qué importa:</strong> Punto de inflexión crítico para el ecosistema de extensiones C/Cython/Rust. Habilita la distribución de wheels sin-GIL de forma sostenible. Si publicas extensiones nativas, esto cambia tu estrategia de packaging.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>⚡ Compresión lossless significativamente más rápida con LLMs (Voyage AI)</h3>\n<p><strong>Qué es:</strong> Investigación que demuestra cómo aprovechar las distribuciones de probabilidad de LLMs para acelerar compresión lossless de texto de forma sustancial.<br />\n**Por qué importa</p>",
+  "items_count": 14,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74"
+    },
+    {
+      "source": "Python Insider",
+      "category": "Dev",
+      "title": "Python 3.16.0 alpha 3 is now available",
+      "link": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/"
+    },
+    {
+      "source": "Python Insider",
+      "category": "Dev",
+      "title": "Stable ABI for Free-Threaded Builds",
+      "link": "https://blog.python.org/2026/12/abi3t/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Programmable Flow Protection is now generally available",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
+    }
+  ]
+}
