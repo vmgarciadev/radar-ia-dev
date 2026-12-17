@@ -1,69 +1,39 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:39:54",
-  "summary_markdown": "## IA\n\n**Tokenizers v1.0.0 de Hugging Face — Reescritura completa de la librería**\nLa librería `tokenizers` alcanza su versión 1.0 con mejoras sustanciales de rendimiento, corrección de bugs históricos y soporte multiplataforma mejorado (incluye WASM/JS y bindings más estables). Si usas pipelines de NLP o entrenas modelos propios, esta versión consolida la API y rompe algunos comportamientos anteriores incorrectos — vale revisar el changelog antes de actualizar en producción.\n`[Alto impacto]`\n\n**Hugging Face Memo Series — Seguridad en ML**\nHF publica una serie de memos internos sobre seguridad en ecosistemas de ML (modelos, datasets, dependencias). Relevante si despliegas modelos de terceros o usas el Hub como fuente de artefactos: cubre vectores de ataque reales como modelos envenenados o dependencias maliciosas.\n`[Útil]`\n\n> ⚠️ *Descartados:* Los casos de cliente de OpenAI (Deutsche Telekom, Brex/Daybreak) son contenido de marketing sin detalles técnicos accionables.\n\n---\n\n## Dev / Ingeniería\n\n**DeepSeek V4.1 Flash — Nuevo modelo de código que supera a Sonnet y GPT-4o en benchmarks**\nUn modelo ligero de DeepSeek supera a Claude Sonnet 3.5 y GPT-4o en el benchmark de coding de Requesty. Si usas LLMs para generación o revisión de código, este modelo podría ofrecer mejor relación calidad/coste. Ojo: benchmark publicado por un vendor interesado — validar con tus casos de uso reales.\n`[Alto impacto]`\n\n**Cloudflare — OIDC Bindings para Workers**\nWorkers ahora puede obtener tokens OIDC directamente desde el runtime de Cloudflare sin que el código del worker maneje el token en ningún momento. Elimina un vector de fuga de credenciales frecuente en edge functions. Cambio arquitectónico importante si construyes integraciones autenticadas en el edge.\n`[Alto impacto]`\n\n**Cloudflare — Análisis de desperdicio en crawlers web**\nCloudflare analiza qué porcentaje del tráfico de crawlers (bots de indexación, scrapers de AI) consume recursos sobre contenido ya visto o no actualizado. Propone estrategias de freshness-aware crawling. Útil si administras APIs públicas, CDNs o quieres optimizar cómo exponses contenido a indexadores de IA.\n`[Útil]`\n\n**Cloudflare Radar — Year in Review 2026**\nInforme anual de tendencias de tráfico, ataques DDoS, adopción de protocolos (HTTP/3, TLS 1.3) y patrones globales de Internet. Referencia útil para decisiones de infraestructura y argumentar inversiones en seguridad/rendimiento.\n`[Útil]`\n\n> ⚠️ *Descartados:* La oferta de trabajo de Statular (ruido de hiring) y el calentador de agua con RTX 4090 (anécdota curiosa, cero impacto práctico para devs).",
-  "summary_html": "<h2>IA</h2>\n<p><strong>Tokenizers v1.0.0 de Hugging Face — Reescritura completa de la librería</strong><br />\nLa librería <code>tokenizers</code> alcanza su versión 1.0 con mejoras sustanciales de rendimiento, corrección de bugs históricos y soporte multiplataforma mejorado (incluye WASM/JS y bindings más estables). Si usas pipelines de NLP o entrenas modelos propios, esta versión consolida la API y rompe algunos comportamientos anteriores incorrectos — vale revisar el changelog antes de actualizar en producción.<br />\n<code>[Alto impacto]</code></p>\n<p><strong>Hugging Face Memo Series — Seguridad en ML</strong><br />\nHF publica una serie de memos internos sobre seguridad en ecosistemas de ML (modelos, datasets, dependencias). Relevante si despliegas modelos de terceros o usas el Hub como fuente de artefactos: cubre vectores de ataque reales como modelos envenenados o dependencias maliciosas.<br />\n<code>[Útil]</code></p>\n<blockquote>\n<p>⚠️ <em>Descartados:</em> Los casos de cliente de OpenAI (Deutsche Telekom, Brex/Daybreak) son contenido de marketing sin detalles técnicos accionables.</p>\n</blockquote>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<p><strong>DeepSeek V4.1 Flash — Nuevo modelo de código que supera a Sonnet y GPT-4o en benchmarks</strong><br />\nUn modelo ligero de DeepSeek supera a Claude Sonnet 3.5 y GPT-4o en el benchmark de coding de Requesty. Si usas LLMs para generación o revisión de código, este modelo podría ofrecer mejor relación calidad/coste. Ojo: benchmark publicado por un vendor interesado — validar con tus casos de uso reales.<br />\n<code>[Alto impacto]</code></p>\n<p><strong>Cloudflare — OIDC Bindings para Workers</strong><br />\nWorkers ahora puede obtener tokens OIDC directamente desde el runtime de Cloudflare sin que el código del worker maneje el token en ningún momento. Elimina un vector de fuga de credenciales frecuente en edge functions. Cambio arquitectónico importante si construyes integraciones autenticadas en el edge.<br />\n<code>[Alto impacto]</code></p>\n<p><strong>Cloudflare — Análisis de desperdicio en crawlers web</strong><br />\nCloudflare analiza qué porcentaje del tráfico de crawlers (bots de indexación, scrapers de AI) consume recursos sobre contenido ya visto o no actualizado. Propone estrategias de freshness-aware crawling. Útil si administras APIs públicas, CDNs o quieres optimizar cómo exponses contenido a indexadores de IA.<br />\n<code>[Útil]</code></p>\n<p><strong>Cloudflare Radar — Year in Review 2026</strong><br />\nInforme anual de tendencias de tráfico, ataques DDoS, adopción de protocolos (HTTP/3, TLS 1.3) y patrones globales de Internet. Referencia útil para decisiones de infraestructura y argumentar inversiones en seguridad/rendimiento.<br />\n<code>[Útil]</code></p>\n<blockquote>\n<p>⚠️ <em>Descartados:</em> La oferta de trabajo de Statular (ruido de hiring) y el calentador de agua con RTX 4090 (anécdota curiosa, cero impacto práctico para devs).</p>\n</blockquote>",
-  "items_count": 10,
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:52:43",
+  "summary_markdown": "## IA\n\n- **Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales**\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. **[Alto impacto]**\n\n- **Cómo usar evals para mejorar GitHub Copilot** *(GitHub Blog)*\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. **[Alto impacto]**\n\n---\n\n## Dev / Ingeniería\n\n- **TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"**\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. **[Alto impacto]**\n\n- **¿Explosión de ciberataques en Navidad?** *(Ask HN)*\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. **[Útil]**\n\n---\n\n> **Descartado:** El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.",
+  "summary_html": "<h2>IA</h2>\n<ul>\n<li>\n<p><strong>Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales</strong><br />\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>Cómo usar evals para mejorar GitHub Copilot</strong> <em>(GitHub Blog)</em><br />\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. <strong>[Alto impacto]</strong></p>\n</li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li>\n<p><strong>TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"</strong><br />\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>¿Explosión de ciberataques en Navidad?</strong> <em>(Ask HN)</em><br />\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. <strong>[Útil]</strong></p>\n</li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.</p>\n</blockquote>",
+  "items_count": 5,
   "items": [
     {
       "source": "OpenAI News",
       "category": "AI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-    },
-    {
-      "source": "OpenAI News",
-      "category": "AI",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Hugging Face Memo Series",
-      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "link": "https://huggingface.co/blog/tokenizers-v1-release"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
-      "link": "https://www.workatastartup.com/jobs/130698"
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "link": "https://news.ycombinator.com/item?id=50933620"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107"
     },
     {
-      "source": "Cloudflare Blog",
+      "source": "GitHub Blog",
       "category": "Dev",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "link": "https://blog.cloudflare.com/radar-2026-year-in-review/"
-    },
-    {
-      "source": "Cloudflare Blog",
-      "category": "Dev",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "link": "https://blog.cloudflare.com/oidc-workers-bindings/"
-    },
-    {
-      "source": "Cloudflare Blog",
-      "category": "Dev",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "link": "https://blog.cloudflare.com/crawler-waste-freshness/"
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
     }
   ]
 }

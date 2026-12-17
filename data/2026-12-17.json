@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:52:43",
+  "summary_markdown": "## IA\n\n- **Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales**\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. **[Alto impacto]**\n\n- **Cómo usar evals para mejorar GitHub Copilot** *(GitHub Blog)*\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. **[Alto impacto]**\n\n---\n\n## Dev / Ingeniería\n\n- **TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"**\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. **[Alto impacto]**\n\n- **¿Explosión de ciberataques en Navidad?** *(Ask HN)*\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. **[Útil]**\n\n---\n\n> **Descartado:** El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.",
+  "summary_html": "<h2>IA</h2>\n<ul>\n<li>\n<p><strong>Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales</strong><br />\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>Cómo usar evals para mejorar GitHub Copilot</strong> <em>(GitHub Blog)</em><br />\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. <strong>[Alto impacto]</strong></p>\n</li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li>\n<p><strong>TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"</strong><br />\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>¿Explosión de ciberataques en Navidad?</strong> <em>(Ask HN)</em><br />\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. <strong>[Útil]</strong></p>\n</li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.</p>\n</blockquote>",
+  "items_count": 5,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "link": "https://news.ycombinator.com/item?id=50933620"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    }
+  ]
+}
