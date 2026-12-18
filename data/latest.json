@@ -1,39 +1,57 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T13:52:43",
-  "summary_markdown": "## IA\n\n- **Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales**\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. **[Alto impacto]**\n\n- **Cómo usar evals para mejorar GitHub Copilot** *(GitHub Blog)*\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. **[Alto impacto]**\n\n---\n\n## Dev / Ingeniería\n\n- **TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"**\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. **[Alto impacto]**\n\n- **¿Explosión de ciberataques en Navidad?** *(Ask HN)*\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. **[Útil]**\n\n---\n\n> **Descartado:** El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.",
-  "summary_html": "<h2>IA</h2>\n<ul>\n<li>\n<p><strong>Claude Opus 5.5 bloquea preguntas sobre GPUs Huawei y modelos locales</strong><br />\nUsuarios reportan que el modelo de Anthropic activa salvaguardas al preguntar sobre hardware Huawei o alternativas de inferencia local. Señal concreta de que los LLMs de frontera están incorporando restricciones geopolíticas/comerciales que pueden afectar flujos de trabajo legítimos de desarrollo. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>Cómo usar evals para mejorar GitHub Copilot</strong> <em>(GitHub Blog)</em><br />\nGuía práctica sobre cómo diseñar evaluaciones sistemáticas para medir y mejorar la calidad de las sugerencias de Copilot en tu codebase. Relevante para equipos que quieren ir más allá del uso por defecto y optimizar el asistente para su dominio específico. <strong>[Alto impacto]</strong></p>\n</li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li>\n<p><strong>TikTok multada con 2.000 M€ en Europa por \"diseño adictivo\"</strong><br />\nPrimera sanción de esta magnitud basada explícitamente en patrones de UX manipulativos. Marca un precedente regulatorio directo para cualquier equipo que diseñe sistemas de recomendación, feeds infinitos o notificaciones agresivas. Los devs deben anticipar que estas prácticas serán escrutadas legalmente. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>¿Explosión de ciberataques en Navidad?</strong> <em>(Ask HN)</em><br />\nHilo de discusión con perspectivas reales de profesionales sobre el incremento histórico de incidentes durante períodos de guardia reducida. Útil como recordatorio operativo: revisar alertas, rotaciones de on-call y superficies expuestas antes de las vacaciones. <strong>[Útil]</strong></p>\n</li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El caso de PerfectTed (OpenAI) es contenido de marketing/customer story sin valor técnico accionable.</p>\n</blockquote>",
-  "items_count": 5,
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:29:23",
+  "summary_markdown": "## IA\n\n### Arabic ASR con NVIDIA Nemotron 3.5 Transcribe: el prompt idioma importa\n**Qué es:** Estudio práctico que demuestra cómo el idioma del prompt afecta drásticamente la precisión en transcripción de árabe usando el modelo Nemotron 3.5 de NVIDIA en Hugging Face.\n**Por qué importa:** Si trabajas con ASR multilingüe, este hallazgo es accionable de inmediato: cambiar el idioma del prompt puede mejorar métricas sin tocar el modelo ni los datos. Aplica a cualquier pipeline de transcripción basado en Whisper-style o modelos similares.\n`[Alto impacto]`\n\n---\n\n### Qwen4 LoRA adapters para coding agéntico\n**Qué es:** Un único adaptador LoRA que permite a Qwen4 operar eficientemente en distintos niveles de razonamiento para tareas de codificación agéntica, sin necesidad de múltiples modelos.\n**Por qué importa:** Reduce significativamente el coste de despliegue de agentes de código: un solo adaptador intercambiable en lugar de varios modelos especializados. Relevante si construyes pipelines de codificación autónoma o agentes con presupuesto de cómputo ajustado.\n`[Alto impacto]`\n\n---\n\n### Segmentación y pointing sin texto en vLLM para Molmo 3\n**Qué es:** Allen AI añade capacidades de segmentación visual y *text-free pointing* (señalar objetos sin describirlos en texto) al backend de inferencia vLLM para su modelo Molmo 3.\n**Por qué importa:** Amplía vLLM más allá de texto puro hacia visión computacional estructurada. Si ya usas vLLM en producción con modelos multimodales, esta integración elimina workarounds para tareas de grounding visual.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### Cómo GitHub Copilot Fusion elige el modelo\n**Qué es:** Post técnico del equipo de GitHub explicando la arquitectura de *Copilot Fusion*: el sistema de enrutamiento que selecciona dinámicamente qué modelo LLM usa Copilot según contexto, tarea y coste.\n**Por qué importa:** Ofrece transparencia real sobre cómo funciona el product detrás del IDE. Para equipos que diseñan sus propios routers de modelos (multi-model orchestration), el razonamiento de diseño es directamente aplicable. También ayuda a entender las decisiones de latencia vs. calidad en Copilot.\n`[Alto impacto]`\n\n---\n\n> **Descartados:** El post de elecciones de OpenAI (análisis político, sin valor técnico), los tres ítems de Hacker News (oferta de trabajo, hilo de opinión y sitio satírico sin contenido técnico accionable).",
+  "summary_html": "<h2>IA</h2>\n<h3>Arabic ASR con NVIDIA Nemotron 3.5 Transcribe: el prompt idioma importa</h3>\n<p><strong>Qué es:</strong> Estudio práctico que demuestra cómo el idioma del prompt afecta drásticamente la precisión en transcripción de árabe usando el modelo Nemotron 3.5 de NVIDIA en Hugging Face.<br />\n<strong>Por qué importa:</strong> Si trabajas con ASR multilingüe, este hallazgo es accionable de inmediato: cambiar el idioma del prompt puede mejorar métricas sin tocar el modelo ni los datos. Aplica a cualquier pipeline de transcripción basado en Whisper-style o modelos similares.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Qwen4 LoRA adapters para coding agéntico</h3>\n<p><strong>Qué es:</strong> Un único adaptador LoRA que permite a Qwen4 operar eficientemente en distintos niveles de razonamiento para tareas de codificación agéntica, sin necesidad de múltiples modelos.<br />\n<strong>Por qué importa:</strong> Reduce significativamente el coste de despliegue de agentes de código: un solo adaptador intercambiable en lugar de varios modelos especializados. Relevante si construyes pipelines de codificación autónoma o agentes con presupuesto de cómputo ajustado.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Segmentación y pointing sin texto en vLLM para Molmo 3</h3>\n<p><strong>Qué es:</strong> Allen AI añade capacidades de segmentación visual y <em>text-free pointing</em> (señalar objetos sin describirlos en texto) al backend de inferencia vLLM para su modelo Molmo 3.<br />\n<strong>Por qué importa:</strong> Amplía vLLM más allá de texto puro hacia visión computacional estructurada. Si ya usas vLLM en producción con modelos multimodales, esta integración elimina workarounds para tareas de grounding visual.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Cómo GitHub Copilot Fusion elige el modelo</h3>\n<p><strong>Qué es:</strong> Post técnico del equipo de GitHub explicando la arquitectura de <em>Copilot Fusion</em>: el sistema de enrutamiento que selecciona dinámicamente qué modelo LLM usa Copilot según contexto, tarea y coste.<br />\n<strong>Por qué importa:</strong> Ofrece transparencia real sobre cómo funciona el product detrás del IDE. Para equipos que diseñan sus propios routers de modelos (multi-model orchestration), el razonamiento de diseño es directamente aplicable. También ayuda a entender las decisiones de latencia vs. calidad en Copilot.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartados:</strong> El post de elecciones de OpenAI (análisis político, sin valor técnico), los tres ítems de Hacker News (oferta de trabajo, hilo de opinión y sitio satírico sin contenido técnico accionable).</p>\n</blockquote>",
+  "items_count": 8,
   "items": [
     {
       "source": "OpenAI News",
       "category": "AI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted"
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
-      "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "link": "https://news.ycombinator.com/item?id=50950472"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-      "link": "https://news.ycombinator.com/item?id=50933620"
+      "title": "Show HN: Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107"
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm"
     },
     {
       "source": "GitHub Blog",
       "category": "Dev",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
     }
   ]
 }
