@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:51:44",
+  "summary_markdown": "## IA\n\n### 🔬 Supervisión humana en investigación con agentes de IA\n**Qué es:** OpenAI publica un estudio sobre cómo medir y mantener la supervisión humana cuando agentes de IA realizan investigación de forma autónoma.\n**Por qué importa:** Si diseñas sistemas agenticos, este paper define métricas concretas de oversight que podrías necesitar implementar por compliance o seguridad. Establece precedente metodológico para pipelines autónomos.\n`[Alto impacto]`\n\n---\n\n### 🖥️ Cómo OpenAI construyó la UI adaptativa de ChatGPT\n**Qué es:** Post técnico que explica las decisiones de arquitectura y los sistemas que permiten que la interfaz de ChatGPT se adapte dinámicamente al contexto de cada conversación.\n**Por qué importa:** Detalla patrones de diseño para UIs impulsadas por modelos de lenguaje —renderizado condicional, gestión de estado, señales de intención— aplicables a cualquier producto con LLM integrado.\n`[Útil]`\n\n---\n\n### 📹 GPT-Live-1.2: vídeo full-duplex en tiempo real\n**Qué es:** OpenAI lanza GPT-Live-1.2 con capacidad de procesar y generar vídeo en modo full-duplex (entrada y salida simultáneas, sin turnos).\n**Por qué importa:** Abre una nueva categoría de aplicaciones: asistentes visuales en tiempo real, interfaces de control por vídeo, tutoriales interactivos. Si trabajas en productos multimedia o de visión, cambia el tablero de posibilidades disponibles hoy.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n### 🔍 Consultas CodeQL personalizadas en GitHub Code Scanning\n**Qué es:** GitHub ahora permite añadir queries CodeQL propias directamente al pipeline de Code Scanning del repositorio, sin infraestructura externa.\n**Por qué importa:** Puedes codificar reglas de seguridad específicas de tu dominio (ej. vulnerabilidades propias de tu framework o patrones de tu codebase) y ejecutarlas automáticamente en cada PR. Eleva el SAST de genérico a contextual.\n`[Alto impacto]`\n\n---\n\n### 🌐 Cloudflare analiza el comportamiento de BGP durante una interrupción de RPKI\n**Qué es:** Post técnico de Cloudflare documentando qué ocurrió en la red global de BGP durante un fallo real de RPKI (el sistema que valida la legitimidad de los anuncios de rutas IP).\n**Por qué importa:** Si gestionas infraestructura de red o te preocupa la resiliencia de tus servicios ante fallos de routing, este análisis con datos reales es material de referencia para entender la fragilidad de BGP y el impacto práctico de RPKI.\n`[Útil]`\n\n---\n\n### 🔒 \"Rechazar todo\" no detiene el tracking en sitios populares\n**Qué es:** Investigación que demuestra que, incluso cuando el clic en \"Rechazar todas las cookies\" funciona técnicamente, el rastreo continúa en una parte significativa de los sitios más visitados.\n**Por qué importa:** Relevante si tu producto maneja consentimiento o si necesitas garantizar privacidad real —no solo UX de conformidad— ante auditorías o regulaciones como GDPR. También es señal de riesgo legal para cualquier equipo que implemente un CMP.\n`[Útil]`\n\n---\n\n> **Descartado como ruido:**\n> - **Wix / dominio robado (HN):** Caso individual de soporte al cliente, sin valor técnico generalizable.\n> - **ML News – Show HN:** Directorio/agregador sin contenido propio analizable en este contexto.",
+  "summary_html": "<h2>IA</h2>\n<h3>🔬 Supervisión humana en investigación con agentes de IA</h3>\n<p><strong>Qué es:</strong> OpenAI publica un estudio sobre cómo medir y mantener la supervisión humana cuando agentes de IA realizan investigación de forma autónoma.<br />\n<strong>Por qué importa:</strong> Si diseñas sistemas agenticos, este paper define métricas concretas de oversight que podrías necesitar implementar por compliance o seguridad. Establece precedente metodológico para pipelines autónomos.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🖥️ Cómo OpenAI construyó la UI adaptativa de ChatGPT</h3>\n<p><strong>Qué es:</strong> Post técnico que explica las decisiones de arquitectura y los sistemas que permiten que la interfaz de ChatGPT se adapte dinámicamente al contexto de cada conversación.<br />\n<strong>Por qué importa:</strong> Detalla patrones de diseño para UIs impulsadas por modelos de lenguaje —renderizado condicional, gestión de estado, señales de intención— aplicables a cualquier producto con LLM integrado.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>📹 GPT-Live-1.2: vídeo full-duplex en tiempo real</h3>\n<p><strong>Qué es:</strong> OpenAI lanza GPT-Live-1.2 con capacidad de procesar y generar vídeo en modo full-duplex (entrada y salida simultáneas, sin turnos).<br />\n<strong>Por qué importa:</strong> Abre una nueva categoría de aplicaciones: asistentes visuales en tiempo real, interfaces de control por vídeo, tutoriales interactivos. Si trabajas en productos multimedia o de visión, cambia el tablero de posibilidades disponibles hoy.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🔍 Consultas CodeQL personalizadas en GitHub Code Scanning</h3>\n<p><strong>Qué es:</strong> GitHub ahora permite añadir queries CodeQL propias directamente al pipeline de Code Scanning del repositorio, sin infraestructura externa.<br />\n<strong>Por qué importa:</strong> Puedes codificar reglas de seguridad específicas de tu dominio (ej. vulnerabilidades propias de tu framework o patrones de tu codebase) y ejecutarlas automáticamente en cada PR. Eleva el SAST de genérico a contextual.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🌐 Cloudflare analiza el comportamiento de BGP durante una interrupción de RPKI</h3>\n<p><strong>Qué es:</strong> Post técnico de Cloudflare documentando qué ocurrió en la red global de BGP durante un fallo real de RPKI (el sistema que valida la legitimidad de los anuncios de rutas IP).<br />\n<strong>Por qué importa:</strong> Si gestionas infraestructura de red o te preocupa la resiliencia de tus servicios ante fallos de routing, este análisis con datos reales es material de referencia para entender la fragilidad de BGP y el impacto práctico de RPKI.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🔒 \"Rechazar todo\" no detiene el tracking en sitios populares</h3>\n<p><strong>Qué es:</strong> Investigación que demuestra que, incluso cuando el clic en \"Rechazar todas las cookies\" funciona técnicamente, el rastreo continúa en una parte significativa de los sitios más visitados.<br />\n<strong>Por qué importa:</strong> Relevante si tu producto maneja consentimiento o si necesitas garantizar privacidad real —no solo UX de conformidad— ante auditorías o regulaciones como GDPR. También es señal de riesgo legal para cualquier equipo que implemente un CMP.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartado como ruido:</strong><br />\n- <strong>Wix / dominio robado (HN):</strong> Caso individual de soporte al cliente, sin valor técnico generalizable.<br />\n- <strong>ML News – Show HN:</strong> Directorio/agregador sin contenido propio analizable en este contexto.</p>\n</blockquote>",
+  "items_count": 8,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "link": "https://opendingo.com/research/2026-11-popular-websites"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Observing BGP during an RPKI outage",
+      "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+    }
+  ]
+}

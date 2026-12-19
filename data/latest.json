@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:29:23",
-  "summary_markdown": "## IA\n\n### Arabic ASR con NVIDIA Nemotron 3.5 Transcribe: el prompt idioma importa\n**Qué es:** Estudio práctico que demuestra cómo el idioma del prompt afecta drásticamente la precisión en transcripción de árabe usando el modelo Nemotron 3.5 de NVIDIA en Hugging Face.\n**Por qué importa:** Si trabajas con ASR multilingüe, este hallazgo es accionable de inmediato: cambiar el idioma del prompt puede mejorar métricas sin tocar el modelo ni los datos. Aplica a cualquier pipeline de transcripción basado en Whisper-style o modelos similares.\n`[Alto impacto]`\n\n---\n\n### Qwen4 LoRA adapters para coding agéntico\n**Qué es:** Un único adaptador LoRA que permite a Qwen4 operar eficientemente en distintos niveles de razonamiento para tareas de codificación agéntica, sin necesidad de múltiples modelos.\n**Por qué importa:** Reduce significativamente el coste de despliegue de agentes de código: un solo adaptador intercambiable en lugar de varios modelos especializados. Relevante si construyes pipelines de codificación autónoma o agentes con presupuesto de cómputo ajustado.\n`[Alto impacto]`\n\n---\n\n### Segmentación y pointing sin texto en vLLM para Molmo 3\n**Qué es:** Allen AI añade capacidades de segmentación visual y *text-free pointing* (señalar objetos sin describirlos en texto) al backend de inferencia vLLM para su modelo Molmo 3.\n**Por qué importa:** Amplía vLLM más allá de texto puro hacia visión computacional estructurada. Si ya usas vLLM en producción con modelos multimodales, esta integración elimina workarounds para tareas de grounding visual.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### Cómo GitHub Copilot Fusion elige el modelo\n**Qué es:** Post técnico del equipo de GitHub explicando la arquitectura de *Copilot Fusion*: el sistema de enrutamiento que selecciona dinámicamente qué modelo LLM usa Copilot según contexto, tarea y coste.\n**Por qué importa:** Ofrece transparencia real sobre cómo funciona el product detrás del IDE. Para equipos que diseñan sus propios routers de modelos (multi-model orchestration), el razonamiento de diseño es directamente aplicable. También ayuda a entender las decisiones de latencia vs. calidad en Copilot.\n`[Alto impacto]`\n\n---\n\n> **Descartados:** El post de elecciones de OpenAI (análisis político, sin valor técnico), los tres ítems de Hacker News (oferta de trabajo, hilo de opinión y sitio satírico sin contenido técnico accionable).",
-  "summary_html": "<h2>IA</h2>\n<h3>Arabic ASR con NVIDIA Nemotron 3.5 Transcribe: el prompt idioma importa</h3>\n<p><strong>Qué es:</strong> Estudio práctico que demuestra cómo el idioma del prompt afecta drásticamente la precisión en transcripción de árabe usando el modelo Nemotron 3.5 de NVIDIA en Hugging Face.<br />\n<strong>Por qué importa:</strong> Si trabajas con ASR multilingüe, este hallazgo es accionable de inmediato: cambiar el idioma del prompt puede mejorar métricas sin tocar el modelo ni los datos. Aplica a cualquier pipeline de transcripción basado en Whisper-style o modelos similares.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Qwen4 LoRA adapters para coding agéntico</h3>\n<p><strong>Qué es:</strong> Un único adaptador LoRA que permite a Qwen4 operar eficientemente en distintos niveles de razonamiento para tareas de codificación agéntica, sin necesidad de múltiples modelos.<br />\n<strong>Por qué importa:</strong> Reduce significativamente el coste de despliegue de agentes de código: un solo adaptador intercambiable en lugar de varios modelos especializados. Relevante si construyes pipelines de codificación autónoma o agentes con presupuesto de cómputo ajustado.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Segmentación y pointing sin texto en vLLM para Molmo 3</h3>\n<p><strong>Qué es:</strong> Allen AI añade capacidades de segmentación visual y <em>text-free pointing</em> (señalar objetos sin describirlos en texto) al backend de inferencia vLLM para su modelo Molmo 3.<br />\n<strong>Por qué importa:</strong> Amplía vLLM más allá de texto puro hacia visión computacional estructurada. Si ya usas vLLM en producción con modelos multimodales, esta integración elimina workarounds para tareas de grounding visual.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>Cómo GitHub Copilot Fusion elige el modelo</h3>\n<p><strong>Qué es:</strong> Post técnico del equipo de GitHub explicando la arquitectura de <em>Copilot Fusion</em>: el sistema de enrutamiento que selecciona dinámicamente qué modelo LLM usa Copilot según contexto, tarea y coste.<br />\n<strong>Por qué importa:</strong> Ofrece transparencia real sobre cómo funciona el product detrás del IDE. Para equipos que diseñan sus propios routers de modelos (multi-model orchestration), el razonamiento de diseño es directamente aplicable. También ayuda a entender las decisiones de latencia vs. calidad en Copilot.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartados:</strong> El post de elecciones de OpenAI (análisis político, sin valor técnico), los tres ítems de Hacker News (oferta de trabajo, hilo de opinión y sitio satírico sin contenido técnico accionable).</p>\n</blockquote>",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:51:44",
+  "summary_markdown": "## IA\n\n### 🔬 Supervisión humana en investigación con agentes de IA\n**Qué es:** OpenAI publica un estudio sobre cómo medir y mantener la supervisión humana cuando agentes de IA realizan investigación de forma autónoma.\n**Por qué importa:** Si diseñas sistemas agenticos, este paper define métricas concretas de oversight que podrías necesitar implementar por compliance o seguridad. Establece precedente metodológico para pipelines autónomos.\n`[Alto impacto]`\n\n---\n\n### 🖥️ Cómo OpenAI construyó la UI adaptativa de ChatGPT\n**Qué es:** Post técnico que explica las decisiones de arquitectura y los sistemas que permiten que la interfaz de ChatGPT se adapte dinámicamente al contexto de cada conversación.\n**Por qué importa:** Detalla patrones de diseño para UIs impulsadas por modelos de lenguaje —renderizado condicional, gestión de estado, señales de intención— aplicables a cualquier producto con LLM integrado.\n`[Útil]`\n\n---\n\n### 📹 GPT-Live-1.2: vídeo full-duplex en tiempo real\n**Qué es:** OpenAI lanza GPT-Live-1.2 con capacidad de procesar y generar vídeo en modo full-duplex (entrada y salida simultáneas, sin turnos).\n**Por qué importa:** Abre una nueva categoría de aplicaciones: asistentes visuales en tiempo real, interfaces de control por vídeo, tutoriales interactivos. Si trabajas en productos multimedia o de visión, cambia el tablero de posibilidades disponibles hoy.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n### 🔍 Consultas CodeQL personalizadas en GitHub Code Scanning\n**Qué es:** GitHub ahora permite añadir queries CodeQL propias directamente al pipeline de Code Scanning del repositorio, sin infraestructura externa.\n**Por qué importa:** Puedes codificar reglas de seguridad específicas de tu dominio (ej. vulnerabilidades propias de tu framework o patrones de tu codebase) y ejecutarlas automáticamente en cada PR. Eleva el SAST de genérico a contextual.\n`[Alto impacto]`\n\n---\n\n### 🌐 Cloudflare analiza el comportamiento de BGP durante una interrupción de RPKI\n**Qué es:** Post técnico de Cloudflare documentando qué ocurrió en la red global de BGP durante un fallo real de RPKI (el sistema que valida la legitimidad de los anuncios de rutas IP).\n**Por qué importa:** Si gestionas infraestructura de red o te preocupa la resiliencia de tus servicios ante fallos de routing, este análisis con datos reales es material de referencia para entender la fragilidad de BGP y el impacto práctico de RPKI.\n`[Útil]`\n\n---\n\n### 🔒 \"Rechazar todo\" no detiene el tracking en sitios populares\n**Qué es:** Investigación que demuestra que, incluso cuando el clic en \"Rechazar todas las cookies\" funciona técnicamente, el rastreo continúa en una parte significativa de los sitios más visitados.\n**Por qué importa:** Relevante si tu producto maneja consentimiento o si necesitas garantizar privacidad real —no solo UX de conformidad— ante auditorías o regulaciones como GDPR. También es señal de riesgo legal para cualquier equipo que implemente un CMP.\n`[Útil]`\n\n---\n\n> **Descartado como ruido:**\n> - **Wix / dominio robado (HN):** Caso individual de soporte al cliente, sin valor técnico generalizable.\n> - **ML News – Show HN:** Directorio/agregador sin contenido propio analizable en este contexto.",
+  "summary_html": "<h2>IA</h2>\n<h3>🔬 Supervisión humana en investigación con agentes de IA</h3>\n<p><strong>Qué es:</strong> OpenAI publica un estudio sobre cómo medir y mantener la supervisión humana cuando agentes de IA realizan investigación de forma autónoma.<br />\n<strong>Por qué importa:</strong> Si diseñas sistemas agenticos, este paper define métricas concretas de oversight que podrías necesitar implementar por compliance o seguridad. Establece precedente metodológico para pipelines autónomos.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🖥️ Cómo OpenAI construyó la UI adaptativa de ChatGPT</h3>\n<p><strong>Qué es:</strong> Post técnico que explica las decisiones de arquitectura y los sistemas que permiten que la interfaz de ChatGPT se adapte dinámicamente al contexto de cada conversación.<br />\n<strong>Por qué importa:</strong> Detalla patrones de diseño para UIs impulsadas por modelos de lenguaje —renderizado condicional, gestión de estado, señales de intención— aplicables a cualquier producto con LLM integrado.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>📹 GPT-Live-1.2: vídeo full-duplex en tiempo real</h3>\n<p><strong>Qué es:</strong> OpenAI lanza GPT-Live-1.2 con capacidad de procesar y generar vídeo en modo full-duplex (entrada y salida simultáneas, sin turnos).<br />\n<strong>Por qué importa:</strong> Abre una nueva categoría de aplicaciones: asistentes visuales en tiempo real, interfaces de control por vídeo, tutoriales interactivos. Si trabajas en productos multimedia o de visión, cambia el tablero de posibilidades disponibles hoy.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🔍 Consultas CodeQL personalizadas en GitHub Code Scanning</h3>\n<p><strong>Qué es:</strong> GitHub ahora permite añadir queries CodeQL propias directamente al pipeline de Code Scanning del repositorio, sin infraestructura externa.<br />\n<strong>Por qué importa:</strong> Puedes codificar reglas de seguridad específicas de tu dominio (ej. vulnerabilidades propias de tu framework o patrones de tu codebase) y ejecutarlas automáticamente en cada PR. Eleva el SAST de genérico a contextual.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🌐 Cloudflare analiza el comportamiento de BGP durante una interrupción de RPKI</h3>\n<p><strong>Qué es:</strong> Post técnico de Cloudflare documentando qué ocurrió en la red global de BGP durante un fallo real de RPKI (el sistema que valida la legitimidad de los anuncios de rutas IP).<br />\n<strong>Por qué importa:</strong> Si gestionas infraestructura de red o te preocupa la resiliencia de tus servicios ante fallos de routing, este análisis con datos reales es material de referencia para entender la fragilidad de BGP y el impacto práctico de RPKI.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🔒 \"Rechazar todo\" no detiene el tracking en sitios populares</h3>\n<p><strong>Qué es:</strong> Investigación que demuestra que, incluso cuando el clic en \"Rechazar todas las cookies\" funciona técnicamente, el rastreo continúa en una parte significativa de los sitios más visitados.<br />\n<strong>Por qué importa:</strong> Relevante si tu producto maneja consentimiento o si necesitas garantizar privacidad real —no solo UX de conformidad— ante auditorías o regulaciones como GDPR. También es señal de riesgo legal para cualquier equipo que implemente un CMP.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartado como ruido:</strong><br />\n- <strong>Wix / dominio robado (HN):</strong> Caso individual de soporte al cliente, sin valor técnico generalizable.<br />\n- <strong>ML News – Show HN:</strong> Directorio/agregador sin contenido propio analizable en este contexto.</p>\n</blockquote>",
   "items_count": 8,
   "items": [
     {
       "source": "OpenAI News",
       "category": "AI",
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report"
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "link": "https://huggingface.co/blog/qwen4-harness-adapters"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "link": "https://news.ycombinator.com/item?id=50950472"
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "link": "https://news.ycombinator.com/item?id=50962809"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Show HN: Everything Is Shit Now",
-      "link": "https://enshittification.peng.ly/"
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "link": "https://mlnews.fyi/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-      "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm"
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "link": "https://opendingo.com/research/2026-11-popular-websites"
     },
     {
       "source": "GitHub Blog",
       "category": "Dev",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Observing BGP during an RPKI outage",
+      "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
     }
   ]
 }
