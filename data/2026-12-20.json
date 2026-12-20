@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:57:41",
+  "summary_markdown": "## IA\n\n**Bloquear tráfico de Anthropic en tu sitio web**\n`robotic` es una librería/herramienta que permite bloquear el crawling de los bots de Anthropic (los que alimentan Claude con datos de entrenamiento) mediante reglas configurables. Útil si quieres proteger tu contenido de ser usado para entrenar modelos sin consentimiento. Complementa o va más allá de lo que permite `robots.txt`.\n**Por qué importa:** Control real sobre quién consume tu contenido; relevante para cualquier dev que gestione un sitio con contenido propietario o sensible.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n**Cloudflare bloquea usuarios que evitan fingerprinting**\nCloudflare está bloqueando activamente a usuarios cuyo navegador/configuración evita las técnicas de fingerprinting que usa para detectar bots. Esto afecta a usuarios con navegadores endurecidos (Tor, Brave, extensiones anti-tracking).\n**Por qué importa:** Si desarrollas apps o servicios detrás de Cloudflare, parte de tu base de usuarios legítima puede estar siendo bloqueada silenciosamente. Revisar la configuración de seguridad de Cloudflare y considerar alternativas o excepciones es recomendable.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartado:** El enlace sobre químicos PFAS en alimentos (AP News) no tiene relevancia técnica para desarrolladores de software o IA. Se omite.",
+  "summary_html": "<h2>IA</h2>\n<p><strong>Bloquear tráfico de Anthropic en tu sitio web</strong><br />\n<code>robotic</code> es una librería/herramienta que permite bloquear el crawling de los bots de Anthropic (los que alimentan Claude con datos de entrenamiento) mediante reglas configurables. Útil si quieres proteger tu contenido de ser usado para entrenar modelos sin consentimiento. Complementa o va más allá de lo que permite <code>robots.txt</code>.<br />\n<strong>Por qué importa:</strong> Control real sobre quién consume tu contenido; relevante para cualquier dev que gestione un sitio con contenido propietario o sensible.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<p><strong>Cloudflare bloquea usuarios que evitan fingerprinting</strong><br />\nCloudflare está bloqueando activamente a usuarios cuyo navegador/configuración evita las técnicas de fingerprinting que usa para detectar bots. Esto afecta a usuarios con navegadores endurecidos (Tor, Brave, extensiones anti-tracking).<br />\n<strong>Por qué importa:</strong> Si desarrollas apps o servicios detrás de Cloudflare, parte de tu base de usuarios legítima puede estar siendo bloqueada silenciosamente. Revisar la configuración de seguridad de Cloudflare y considerar alternativas o excepciones es recomendable.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartado:</strong> El enlace sobre químicos PFAS en alimentos (AP News) no tiene relevancia técnica para desarrolladores de software o IA. Se omite.</p>\n</blockquote>",
+  "items_count": 3,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Block Anthropic traffic from your websites",
+      "link": "https://github.com/LEXUGE/robotic"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+    }
+  ]
+}
