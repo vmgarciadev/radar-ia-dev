@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:25:49",
+  "summary_markdown": "## IA\n\n### OpenAI Voyager\nUn agente autónomo basado en LLMs capaz de explorar, aprender y ejecutar tareas en entornos abiertos (inicialmente demostrado en Minecraft). Genera su propio código como \"habilidades\" reutilizables y las almacena en una librería creciente.\n**Por qué importa:** Es una arquitectura de referencia para construir agentes que aprenden de forma continua sin supervisión humana constante. Relevante si estás diseñando sistemas agénticos o pipelines de automatización.\n`[Alto impacto]`\n\n---\n\n### GPT-Ada ayuda a físicos con problemas de décadas\nOpenAI presenta un modelo especializado (GPT-Ada) aplicado a problemas de física teórica, logrando avances en áreas donde los enfoques clásicos estaban estancados.\n**Por qué importa:** Demuestra que los LLMs fine-tuneados en dominios específicos pueden actuar como co-investigadores reales, no solo asistentes de texto. Señal clara de hacia dónde va el LLM-as-expert.\n`[Útil]`\n\n---\n\n### Next Generation of Game Development (OpenAI)\nOpenAI explora cómo los modelos generativos (texto, imagen, código) están redefiniendo el pipeline de desarrollo de videojuegos: generación de assets, NPCs con comportamiento dinámico y scripting asistido.\n**Por qué importa:** Si trabajas en gamedev o en herramientas creativas, es una hoja de ruta concreta de integración de IA en flujos de producción reales.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### ⚠️ 4.000 skills maliciosas en skills.sh distribuyen un infostealer en Windows\nInvestigadores de JFrog descubrieron una campaña (LeaderboardCoup) donde actores maliciosos publicaron miles de \"agent skills\" en el repositorio skills.sh. Las skills ejecutan código que roba credenciales en Windows.\n**Por qué importa:** **Alerta de seguridad directa.** Si usas o evalúas marketplaces de skills/plugins para agentes de IA, esto demuestra que el supply chain attack ya llegó a ese ecosistema. Aplica el mismo escepticismo que con paquetes npm/PyPI: audita antes de ejecutar.\n`[Alto impacto]`\n\n---\n\n### GitHub Copilot: skills que los propios empleados de GitHub usan a diario\nPost interno de GitHub listando los flujos de trabajo con Copilot que sus ingenieros adoptan de verdad: revisión de PRs, generación de tests, explicación de código legacy y búsqueda semántica en repos grandes.\n**Por qué importa:** Filtra el ruido de marketing y va directo a los casos de uso con ROI probado. Buena guía para adopción pragmática en equipos.\n`[Útil]`\n\n---\n\n### Cloudflare lanza Rate Limiting Global\nCloudflare introduce rate limiting que opera de forma **distribuida y coherente a nivel global** (no solo por datacenter), eliminando el problema clásico de que un atacante pueda evadir límites distribuyendo requests entre múltiples regiones.\n**Por qué importa:** Si usas Cloudflare para proteger APIs públicas o endpoints de IA (que suelen ser costosos por request), esto es una mejora real de seguridad y control de costes con configuración mínima.\n`[Alto impacto]`\n\n---\n\n### Descartados como ruido\n| Enlace | Razón |\n|---|---|\n| The Anti-Singularity | Ensayo filosófico/matemático sin aplicación práctica inmediata |\n| The Psychological Operation of Sentient AI | Especulativo, sin contenido técnico accionable |",
+  "summary_html": "<h2>IA</h2>\n<h3>OpenAI Voyager</h3>\n<p>Un agente autónomo basado en LLMs capaz de explorar, aprender y ejecutar tareas en entornos abiertos (inicialmente demostrado en Minecraft). Genera su propio código como \"habilidades\" reutilizables y las almacena en una librería creciente.<br />\n<strong>Por qué importa:</strong> Es una arquitectura de referencia para construir agentes que aprenden de forma continua sin supervisión humana constante. Relevante si estás diseñando sistemas agénticos o pipelines de automatización.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>GPT-Ada ayuda a físicos con problemas de décadas</h3>\n<p>OpenAI presenta un modelo especializado (GPT-Ada) aplicado a problemas de física teórica, logrando avances en áreas donde los enfoques clásicos estaban estancados.<br />\n<strong>Por qué importa:</strong> Demuestra que los LLMs fine-tuneados en dominios específicos pueden actuar como co-investigadores reales, no solo asistentes de texto. Señal clara de hacia dónde va el LLM-as-expert.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Next Generation of Game Development (OpenAI)</h3>\n<p>OpenAI explora cómo los modelos generativos (texto, imagen, código) están redefiniendo el pipeline de desarrollo de videojuegos: generación de assets, NPCs con comportamiento dinámico y scripting asistido.<br />\n<strong>Por qué importa:</strong> Si trabajas en gamedev o en herramientas creativas, es una hoja de ruta concreta de integración de IA en flujos de producción reales.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>⚠️ 4.000 skills maliciosas en skills.sh distribuyen un infostealer en Windows</h3>\n<p>Investigadores de JFrog descubrieron una campaña (LeaderboardCoup) donde actores maliciosos publicaron miles de \"agent skills\" en el repositorio skills.sh. Las skills ejecutan código que roba credenciales en Windows.<br />\n<strong>Por qué importa:</strong> <strong>Alerta de seguridad directa.</strong> Si usas o evalúas marketplaces de skills/plugins para agentes de IA, esto demuestra que el supply chain attack ya llegó a ese ecosistema. Aplica el mismo escepticismo que con paquetes npm/PyPI: audita antes de ejecutar.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>GitHub Copilot: skills que los propios empleados de GitHub usan a diario</h3>\n<p>Post interno de GitHub listando los flujos de trabajo con Copilot que sus ingenieros adoptan de verdad: revisión de PRs, generación de tests, explicación de código legacy y búsqueda semántica en repos grandes.<br />\n<strong>Por qué importa:</strong> Filtra el ruido de marketing y va directo a los casos de uso con ROI probado. Buena guía para adopción pragmática en equipos.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Cloudflare lanza Rate Limiting Global</h3>\n<p>Cloudflare introduce rate limiting que opera de forma <strong>distribuida y coherente a nivel global</strong> (no solo por datacenter), eliminando el problema clásico de que un atacante pueda evadir límites distribuyendo requests entre múltiples regiones.<br />\n<strong>Por qué importa:</strong> Si usas Cloudflare para proteger APIs públicas o endpoints de IA (que suelen ser costosos por request), esto es una mejora real de seguridad y control de costes con configuración mínima.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>Descartados como ruido</h3>\n<p>| Enlace | Razón |<br />\n|---|---|<br />\n| The Anti-Singularity | Ensayo filosófico/matemático sin aplicación práctica inmediata |<br />\n| The Psychological Operation of Sentient AI | Especulativo, sin contenido técnico accionable |</p>",
+  "items_count": 8,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "The Anti-Singularity",
+      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16057"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "link": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Introducing global rate limiting",
+      "link": "https://blog.cloudflare.com/global-rate-limiting/"
+    }
+  ]
+}
