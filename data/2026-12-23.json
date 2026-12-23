@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:29:19",
+  "summary_markdown": "## IA\n\n### 🤖 ChatGPT for Financial Services con GPT-4.5 / modelos mejorados\n**Qué es:** OpenAI actualiza su vertical financiero con capacidades de razonamiento mejoradas, integración de datos en tiempo real y cumplimiento normativo (SOC 2, etc.).\n**Por qué importa:** Si construyes sobre la API de OpenAI en contextos regulados (fintech, banca, seguros), este update marca qué niveles de compliance ya vienen \"de fábrica\" y qué puedes delegar al modelo vs. implementar tú.\n`[Útil]`\n\n---\n\n### 🛡️ Update sobre Safety Cases en OpenAI\n**Qué es:** OpenAI publica su marco formal de \"safety cases\": cómo evalúan internamente si un modelo es suficientemente seguro para desplegarse.\n**Por qué importa:** Es documentación de referencia si debes justificar decisiones de riesgo ante stakeholders o si trabajas en sistemas con requerimientos de AI governance. Anticipa el lenguaje regulatorio que se viene.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartado:** *Opening an OpenAI Office in Canada* — noticia corporativa sin impacto técnico directo.\n\n---\n\n## Dev / Ingeniería\n\n### ⚡ Inferrax — Motor LLM en Rust + Metal que corre 95B MoE en 23 GiB\n**Qué es:** Engine de inferencia open source escrito en Rust con backend Metal (Apple Silicon) capaz de ejecutar modelos Mixture-of-Experts de 95B parámetros en ~23 GiB de VRAM.\n**Por qué importa:** Demuestra que correr modelos masivos en hardware consumer/prosumer es ya una realidad sin depender de nubes. Si haces inferencia local o edge AI, es una referencia técnica directa sobre cuánto puedes comprimir con MoE + kernels optimizados.\n`[Alto impacto]`\n\n---\n\n### 🌐 Walkable Library of Alexandria en 154 KB con Three.js procedural\n**Qué es:** Demo técnica: un entorno 3D navegable y complejo generado proceduralmente en solo 154 KB usando Three.js.\n**Por qué importa:** Caso de estudio brutal de optimización para web. Útil si trabajas en visualizaciones, juegos web o cualquier contexto donde el bundle size importa. La técnica de generación procedural aplicada aquí es directamente exportable.\n`[Útil]`\n\n---\n\n### 🤖 QuBot Season 2 — Agente de analytics que aprende entre requests (GitHub)\n**Qué es:** GitHub documenta cómo evolucionaron su agente interno de analytics para que acumule contexto y \"aprenda\" patrones entre sesiones, en lugar de empezar desde cero cada vez.\n**Por qué importa:** Es uno de los pocos casos reales y detallados de agente con memoria persistente en producción. Muy aplicable si estás diseñando agentes con estado, RAG incremental o pipelines de analytics con LLMs.\n`[Alto impacto]`\n\n---\n\n### 🛡️ Autonomous WAF de Cloudflare — detección por patrones, no por reglas\n**Qué es:** Cloudflare lanza un WAF que detecta ataques analizando patrones de comportamiento en tiempo real, sin depender exclusivamente de firmas estáticas.\n**Por qué importa:** Cambia el modelo mental de \"actualizar reglas manualmente\" a detección adaptativa. Si gestionas APIs públicas o infraestructura expuesta, es el nuevo estándar de referencia para WAF moderno.\n`[Alto impacto]`\n\n---\n\n### 🔒 Protección contra UDP Flood en Cloudflare Realtime (STUN/TURN)\n**Qué es:** Post técnico detallado sobre cómo Cloudflare implementó protección DoS para su",
+  "summary_html": "<h2>IA</h2>\n<h3>🤖 ChatGPT for Financial Services con GPT-4.5 / modelos mejorados</h3>\n<p><strong>Qué es:</strong> OpenAI actualiza su vertical financiero con capacidades de razonamiento mejoradas, integración de datos en tiempo real y cumplimiento normativo (SOC 2, etc.).<br />\n<strong>Por qué importa:</strong> Si construyes sobre la API de OpenAI en contextos regulados (fintech, banca, seguros), este update marca qué niveles de compliance ya vienen \"de fábrica\" y qué puedes delegar al modelo vs. implementar tú.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🛡️ Update sobre Safety Cases en OpenAI</h3>\n<p><strong>Qué es:</strong> OpenAI publica su marco formal de \"safety cases\": cómo evalúan internamente si un modelo es suficientemente seguro para desplegarse.<br />\n<strong>Por qué importa:</strong> Es documentación de referencia si debes justificar decisiones de riesgo ante stakeholders o si trabajas en sistemas con requerimientos de AI governance. Anticipa el lenguaje regulatorio que se viene.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartado:</strong> <em>Opening an OpenAI Office in Canada</em> — noticia corporativa sin impacto técnico directo.</p>\n</blockquote>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>⚡ Inferrax — Motor LLM en Rust + Metal que corre 95B MoE en 23 GiB</h3>\n<p><strong>Qué es:</strong> Engine de inferencia open source escrito en Rust con backend Metal (Apple Silicon) capaz de ejecutar modelos Mixture-of-Experts de 95B parámetros en ~23 GiB de VRAM.<br />\n<strong>Por qué importa:</strong> Demuestra que correr modelos masivos en hardware consumer/prosumer es ya una realidad sin depender de nubes. Si haces inferencia local o edge AI, es una referencia técnica directa sobre cuánto puedes comprimir con MoE + kernels optimizados.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🌐 Walkable Library of Alexandria en 154 KB con Three.js procedural</h3>\n<p><strong>Qué es:</strong> Demo técnica: un entorno 3D navegable y complejo generado proceduralmente en solo 154 KB usando Three.js.<br />\n<strong>Por qué importa:</strong> Caso de estudio brutal de optimización para web. Útil si trabajas en visualizaciones, juegos web o cualquier contexto donde el bundle size importa. La técnica de generación procedural aplicada aquí es directamente exportable.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🤖 QuBot Season 2 — Agente de analytics que aprende entre requests (GitHub)</h3>\n<p><strong>Qué es:</strong> GitHub documenta cómo evolucionaron su agente interno de analytics para que acumule contexto y \"aprenda\" patrones entre sesiones, en lugar de empezar desde cero cada vez.<br />\n<strong>Por qué importa:</strong> Es uno de los pocos casos reales y detallados de agente con memoria persistente en producción. Muy aplicable si estás diseñando agentes con estado, RAG incremental o pipelines de analytics con LLMs.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🛡️ Autonomous WAF de Cloudflare — detección por patrones, no por reglas</h3>\n<p><strong>Qué es:</strong> Cloudflare lanza un WAF que detecta ataques analizando patrones de comportamiento en tiempo real, sin depender exclusivamente de firmas estáticas.<br />\n<strong>Por qué importa:</strong> Cambia el modelo mental de \"actualizar reglas manualmente\" a detección adaptativa. Si gestionas APIs públicas o infraestructura expuesta, es el nuevo estándar de referencia para WAF moderno.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🔒 Protección contra UDP Flood en Cloudflare Realtime (STUN/TURN)</h3>\n<p><strong>Qué es:</strong> Post técnico detallado sobre cómo Cloudflare implementó protección DoS para su</p>",
+  "items_count": 10,
+  "items": [
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "link": "https://sunfield.dev/alexandria"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "The Great AI Freakout Is Coming",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "link": "https://blog.cloudflare.com/autonomous-waf/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    }
+  ]
+}

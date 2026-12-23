@@ -1,45 +1,69 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:41:47",
-  "summary_markdown": "## IA\n\n### 🚀 LFM3 hasta 4.5x más rápido en dispositivos edge con DFlash2\n**Qué es:** Liquid AI publica técnica de *speculative decoding* usando \"drafters\" DFlash2 que acelera sus modelos LFM3 hasta 4.5x en laptops y móviles sin pérdida de calidad.\n**Por qué importa:** Si despiegas LLMs en edge (Android, iOS, laptops sin GPU dedicada), esto cambia drásticamente la viabilidad de inferencia local. Técnica replicable con otros modelos.\n`[Alto impacto]`\n\n---\n\n### 🤖 Control agéntico de robots físicos desde prompts de texto (NVIDIA + HuggingFace)\n**Qué es:** Demo end-to-end donde un agente LLM controla un robot físico (Microduck) en Isaac Sim y hardware Jetson Orin Nano, traduciendo instrucciones en lenguaje natural a acciones reales.\n**Por qué importa:** Muestra un stack concreto y reproducible (HF + Isaac Sim + Jetson) para robótica agéntica. Punto de entrada práctico si estás explorando IA embodied o automatización física.\n`[Útil]`\n\n---\n\n## Dev / Ingeniería\n\n### 🔒 OpenWrt 25.12.7 parchea vulnerabilidad crítica\n**Qué es:** Actualización de seguridad urgente para OpenWrt que corrige una vulnerabilidad crítica (detalles en LWN).\n**Por qué importa:** Si administras routers, dispositivos IoT o infraestructura de red con OpenWrt, actualización obligatoria e inmediata. No ignorar.\n`[Alto impacto]`\n\n---\n\n### 🍎 Linux nativo en Apple Silicon M1–M6 (Aurora Silicon)\n**Qué es:** Proyecto que lleva Linux completamente funcional a chips Apple Silicon, incluyendo la generación M4/M5/M6 más reciente.\n**Por qué importa:** Abre el hardware de Apple (excelente relación rendimiento/watt) a flujos de trabajo Linux nativos sin virtualización. Relevante para devs que quieren el hardware pero no el ecosistema macOS.\n`[Útil]`\n\n---\n\n### ⚙️ Git 2.98: novedades destacadas\n**Qué es:** Resumen oficial de GitHub con las mejoras más relevantes de la nueva versión de Git.\n**Por qué importa:** Git es herramienta diaria; cada release trae optimizaciones de rendimiento, nuevos flags y correcciones que afectan workflows de CI/CD y colaboración. Vale revisar los cambios antes de actualizar en producción.\n`[Útil]`\n\n---\n\n> **Descartado:** El enlace sobre endometriosis (*Hacker News*) no tiene relevancia técnica para desarrollo de software ni IA. Ruido editorial.",
-  "summary_html": "<h2>IA</h2>\n<h3>🚀 LFM3 hasta 4.5x más rápido en dispositivos edge con DFlash2</h3>\n<p><strong>Qué es:</strong> Liquid AI publica técnica de <em>speculative decoding</em> usando \"drafters\" DFlash2 que acelera sus modelos LFM3 hasta 4.5x en laptops y móviles sin pérdida de calidad.<br />\n<strong>Por qué importa:</strong> Si despiegas LLMs en edge (Android, iOS, laptops sin GPU dedicada), esto cambia drásticamente la viabilidad de inferencia local. Técnica replicable con otros modelos.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🤖 Control agéntico de robots físicos desde prompts de texto (NVIDIA + HuggingFace)</h3>\n<p><strong>Qué es:</strong> Demo end-to-end donde un agente LLM controla un robot físico (Microduck) en Isaac Sim y hardware Jetson Orin Nano, traduciendo instrucciones en lenguaje natural a acciones reales.<br />\n<strong>Por qué importa:</strong> Muestra un stack concreto y reproducible (HF + Isaac Sim + Jetson) para robótica agéntica. Punto de entrada práctico si estás explorando IA embodied o automatización física.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🔒 OpenWrt 25.12.7 parchea vulnerabilidad crítica</h3>\n<p><strong>Qué es:</strong> Actualización de seguridad urgente para OpenWrt que corrige una vulnerabilidad crítica (detalles en LWN).<br />\n<strong>Por qué importa:</strong> Si administras routers, dispositivos IoT o infraestructura de red con OpenWrt, actualización obligatoria e inmediata. No ignorar.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🍎 Linux nativo en Apple Silicon M1–M6 (Aurora Silicon)</h3>\n<p><strong>Qué es:</strong> Proyecto que lleva Linux completamente funcional a chips Apple Silicon, incluyendo la generación M4/M5/M6 más reciente.<br />\n<strong>Por qué importa:</strong> Abre el hardware de Apple (excelente relación rendimiento/watt) a flujos de trabajo Linux nativos sin virtualización. Relevante para devs que quieren el hardware pero no el ecosistema macOS.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>⚙️ Git 2.98: novedades destacadas</h3>\n<p><strong>Qué es:</strong> Resumen oficial de GitHub con las mejoras más relevantes de la nueva versión de Git.<br />\n<strong>Por qué importa:</strong> Git es herramienta diaria; cada release trae optimizaciones de rendimiento, nuevos flags y correcciones que afectan workflows de CI/CD y colaboración. Vale revisar los cambios antes de actualizar en producción.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El enlace sobre endometriosis (<em>Hacker News</em>) no tiene relevancia técnica para desarrollo de software ni IA. Ruido editorial.</p>\n</blockquote>",
-  "items_count": 6,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T14:29:19",
+  "summary_markdown": "## IA\n\n### 🤖 ChatGPT for Financial Services con GPT-4.5 / modelos mejorados\n**Qué es:** OpenAI actualiza su vertical financiero con capacidades de razonamiento mejoradas, integración de datos en tiempo real y cumplimiento normativo (SOC 2, etc.).\n**Por qué importa:** Si construyes sobre la API de OpenAI en contextos regulados (fintech, banca, seguros), este update marca qué niveles de compliance ya vienen \"de fábrica\" y qué puedes delegar al modelo vs. implementar tú.\n`[Útil]`\n\n---\n\n### 🛡️ Update sobre Safety Cases en OpenAI\n**Qué es:** OpenAI publica su marco formal de \"safety cases\": cómo evalúan internamente si un modelo es suficientemente seguro para desplegarse.\n**Por qué importa:** Es documentación de referencia si debes justificar decisiones de riesgo ante stakeholders o si trabajas en sistemas con requerimientos de AI governance. Anticipa el lenguaje regulatorio que se viene.\n`[Útil]`\n\n---\n\n> ⚠️ **Descartado:** *Opening an OpenAI Office in Canada* — noticia corporativa sin impacto técnico directo.\n\n---\n\n## Dev / Ingeniería\n\n### ⚡ Inferrax — Motor LLM en Rust + Metal que corre 95B MoE en 23 GiB\n**Qué es:** Engine de inferencia open source escrito en Rust con backend Metal (Apple Silicon) capaz de ejecutar modelos Mixture-of-Experts de 95B parámetros en ~23 GiB de VRAM.\n**Por qué importa:** Demuestra que correr modelos masivos en hardware consumer/prosumer es ya una realidad sin depender de nubes. Si haces inferencia local o edge AI, es una referencia técnica directa sobre cuánto puedes comprimir con MoE + kernels optimizados.\n`[Alto impacto]`\n\n---\n\n### 🌐 Walkable Library of Alexandria en 154 KB con Three.js procedural\n**Qué es:** Demo técnica: un entorno 3D navegable y complejo generado proceduralmente en solo 154 KB usando Three.js.\n**Por qué importa:** Caso de estudio brutal de optimización para web. Útil si trabajas en visualizaciones, juegos web o cualquier contexto donde el bundle size importa. La técnica de generación procedural aplicada aquí es directamente exportable.\n`[Útil]`\n\n---\n\n### 🤖 QuBot Season 2 — Agente de analytics que aprende entre requests (GitHub)\n**Qué es:** GitHub documenta cómo evolucionaron su agente interno de analytics para que acumule contexto y \"aprenda\" patrones entre sesiones, en lugar de empezar desde cero cada vez.\n**Por qué importa:** Es uno de los pocos casos reales y detallados de agente con memoria persistente en producción. Muy aplicable si estás diseñando agentes con estado, RAG incremental o pipelines de analytics con LLMs.\n`[Alto impacto]`\n\n---\n\n### 🛡️ Autonomous WAF de Cloudflare — detección por patrones, no por reglas\n**Qué es:** Cloudflare lanza un WAF que detecta ataques analizando patrones de comportamiento en tiempo real, sin depender exclusivamente de firmas estáticas.\n**Por qué importa:** Cambia el modelo mental de \"actualizar reglas manualmente\" a detección adaptativa. Si gestionas APIs públicas o infraestructura expuesta, es el nuevo estándar de referencia para WAF moderno.\n`[Alto impacto]`\n\n---\n\n### 🔒 Protección contra UDP Flood en Cloudflare Realtime (STUN/TURN)\n**Qué es:** Post técnico detallado sobre cómo Cloudflare implementó protección DoS para su",
+  "summary_html": "<h2>IA</h2>\n<h3>🤖 ChatGPT for Financial Services con GPT-4.5 / modelos mejorados</h3>\n<p><strong>Qué es:</strong> OpenAI actualiza su vertical financiero con capacidades de razonamiento mejoradas, integración de datos en tiempo real y cumplimiento normativo (SOC 2, etc.).<br />\n<strong>Por qué importa:</strong> Si construyes sobre la API de OpenAI en contextos regulados (fintech, banca, seguros), este update marca qué niveles de compliance ya vienen \"de fábrica\" y qué puedes delegar al modelo vs. implementar tú.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🛡️ Update sobre Safety Cases en OpenAI</h3>\n<p><strong>Qué es:</strong> OpenAI publica su marco formal de \"safety cases\": cómo evalúan internamente si un modelo es suficientemente seguro para desplegarse.<br />\n<strong>Por qué importa:</strong> Es documentación de referencia si debes justificar decisiones de riesgo ante stakeholders o si trabajas en sistemas con requerimientos de AI governance. Anticipa el lenguaje regulatorio que se viene.<br />\n<code>[Útil]</code></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartado:</strong> <em>Opening an OpenAI Office in Canada</em> — noticia corporativa sin impacto técnico directo.</p>\n</blockquote>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>⚡ Inferrax — Motor LLM en Rust + Metal que corre 95B MoE en 23 GiB</h3>\n<p><strong>Qué es:</strong> Engine de inferencia open source escrito en Rust con backend Metal (Apple Silicon) capaz de ejecutar modelos Mixture-of-Experts de 95B parámetros en ~23 GiB de VRAM.<br />\n<strong>Por qué importa:</strong> Demuestra que correr modelos masivos en hardware consumer/prosumer es ya una realidad sin depender de nubes. Si haces inferencia local o edge AI, es una referencia técnica directa sobre cuánto puedes comprimir con MoE + kernels optimizados.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🌐 Walkable Library of Alexandria en 154 KB con Three.js procedural</h3>\n<p><strong>Qué es:</strong> Demo técnica: un entorno 3D navegable y complejo generado proceduralmente en solo 154 KB usando Three.js.<br />\n<strong>Por qué importa:</strong> Caso de estudio brutal de optimización para web. Útil si trabajas en visualizaciones, juegos web o cualquier contexto donde el bundle size importa. La técnica de generación procedural aplicada aquí es directamente exportable.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🤖 QuBot Season 2 — Agente de analytics que aprende entre requests (GitHub)</h3>\n<p><strong>Qué es:</strong> GitHub documenta cómo evolucionaron su agente interno de analytics para que acumule contexto y \"aprenda\" patrones entre sesiones, en lugar de empezar desde cero cada vez.<br />\n<strong>Por qué importa:</strong> Es uno de los pocos casos reales y detallados de agente con memoria persistente en producción. Muy aplicable si estás diseñando agentes con estado, RAG incremental o pipelines de analytics con LLMs.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🛡️ Autonomous WAF de Cloudflare — detección por patrones, no por reglas</h3>\n<p><strong>Qué es:</strong> Cloudflare lanza un WAF que detecta ataques analizando patrones de comportamiento en tiempo real, sin depender exclusivamente de firmas estáticas.<br />\n<strong>Por qué importa:</strong> Cambia el modelo mental de \"actualizar reglas manualmente\" a detección adaptativa. Si gestionas APIs públicas o infraestructura expuesta, es el nuevo estándar de referencia para WAF moderno.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🔒 Protección contra UDP Flood en Cloudflare Realtime (STUN/TURN)</h3>\n<p><strong>Qué es:</strong> Post técnico detallado sobre cómo Cloudflare implementó protección DoS para su</p>",
+  "items_count": 10,
   "items": [
     {
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "source": "Hugging Face Blog",
+      "source": "OpenAI News",
       "category": "AI",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "source": "OpenAI News",
+      "category": "AI",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "link": "https://www.intechopen.com/chapters/1241764"
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/"
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "link": "https://sunfield.dev/alexandria"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "link": "https://lwn.net/Articles/1115634/"
+      "title": "The Great AI Freakout Is Coming",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/"
     },
     {
       "source": "GitHub Blog",
       "category": "Dev",
-      "title": "Highlights from Git 2.98",
-      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "link": "https://blog.cloudflare.com/autonomous-waf/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+    },
+    {
+      "source": "Cloudflare Blog",
+      "category": "Dev",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
     }
   ]
 }
