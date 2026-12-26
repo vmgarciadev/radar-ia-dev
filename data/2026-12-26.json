@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T13:51:45",
+  "summary_markdown": "## IA\n\n*No hay entradas de IA en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n- **Alternativa más simple y rápida a Nix** — `namios.dev` propone un gestor de entornos/paquetes que busca resolver la curva de aprendizaje pronunciada de Nix manteniendo reproducibilidad. Relevante si gestionas entornos de desarrollo o CI/CD y Nix te ha resultado excesivamente complejo. `[Útil]`\n\n- **Un año con GrapheneOS** — Revisión práctica y honesta de usar GrapheneOS como sistema operativo diario. Interesa a devs preocupados por privacidad, seguridad en dispositivos móviles o que despliegan apps y quieren entender entornos endurecidos. `[Útil]`\n\n---\n\n> **Descartado:** El enlace de *9 Mothers (YC P26) Is Hiring* es una oferta de trabajo promocional sin contenido técnico relevante.\n\n---\n\n**Nota:** La lista enviada es muy corta y homogénea. Para un análisis de mayor valor, incluye feeds de fuentes como *The Pragmatic Engineer*, *tldr.tech*, *TLDR AI*, *InfoQ* o blogs técnicos de Anthropic/OpenAI/Google DeepMind.",
+  "summary_html": "<h2>IA</h2>\n<p><em>No hay entradas de IA en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li>\n<p><strong>Alternativa más simple y rápida a Nix</strong> — <code>namios.dev</code> propone un gestor de entornos/paquetes que busca resolver la curva de aprendizaje pronunciada de Nix manteniendo reproducibilidad. Relevante si gestionas entornos de desarrollo o CI/CD y Nix te ha resultado excesivamente complejo. <code>[Útil]</code></p>\n</li>\n<li>\n<p><strong>Un año con GrapheneOS</strong> — Revisión práctica y honesta de usar GrapheneOS como sistema operativo diario. Interesa a devs preocupados por privacidad, seguridad en dispositivos móviles o que despliegan apps y quieren entender entornos endurecidos. <code>[Útil]</code></p>\n</li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Descartado:</strong> El enlace de <em>9 Mothers (YC P26) Is Hiring</em> es una oferta de trabajo promocional sin contenido técnico relevante.</p>\n</blockquote>\n<hr />\n<p><strong>Nota:</strong> La lista enviada es muy corta y homogénea. Para un análisis de mayor valor, incluye feeds de fuentes como <em>The Pragmatic Engineer</em>, <em>tldr.tech</em>, <em>TLDR AI</em>, <em>InfoQ</em> o blogs técnicos de Anthropic/OpenAI/Google DeepMind.</p>",
+  "items_count": 3,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "A Year of GrapheneOS",
+      "link": "https://mossward.li/articles/a-year-of-grapheneos/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers"
+    }
+  ]
+}
