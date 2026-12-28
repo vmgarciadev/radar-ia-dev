@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T17:21:43",
+  "summary_markdown": "## IA\n\n*No se encontraron artículos de IA con suficiente relevancia técnica en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n**Claymation con Three.js**\nRepositorio que implementa un efecto visual estilo \"claymation\" (arcilla animada) usando Three.js mediante shaders y post-procesamiento. Útil como referencia técnica para devs que trabajan con gráficos 3D en web: muestra técnicas concretas de renderizado no fotorrealista (NPR) aplicables a proyectos creativos o de juegos.\n`[Útil]`\n\n---\n\n**Re-arquitectura del DNS de GitHub**\nGitHub documenta cómo simplificó y fortaleció su stack DNS interno para mejorar resiliencia y reducir complejidad operativa. Muy relevante para devs de infraestructura y SREs: explica decisiones de diseño reales (trade-offs, herramientas elegidas, lecciones aprendidas) en un sistema a escala masiva.\n`[Alto impacto]`\n\n---\n\n**Modernización de speed.python.org**\nEl equipo de Python actualiza la plataforma de benchmarking oficial del lenguaje. Relevante para devs que siguen el rendimiento de CPython: la infraestructura renovada permitirá datos de performance más fiables y frecuentes, útil para evaluar mejoras entre versiones.\n`[Útil]`\n\n---\n\n### 🗑️ Descartados como ruido\n\n| Enlace | Motivo |\n|---|---|\n| Magic/D&D unionización | Sin relevancia técnica para devs |\n| QBasically | Sitio introductorio a QBasic; valor histórico/nostálgico, nulo impacto práctico actual |",
+  "summary_html": "<h2>IA</h2>\n<p><em>No se encontraron artículos de IA con suficiente relevancia técnica en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<p><strong>Claymation con Three.js</strong><br />\nRepositorio que implementa un efecto visual estilo \"claymation\" (arcilla animada) usando Three.js mediante shaders y post-procesamiento. Útil como referencia técnica para devs que trabajan con gráficos 3D en web: muestra técnicas concretas de renderizado no fotorrealista (NPR) aplicables a proyectos creativos o de juegos.<br />\n<code>[Útil]</code></p>\n<hr />\n<p><strong>Re-arquitectura del DNS de GitHub</strong><br />\nGitHub documenta cómo simplificó y fortaleció su stack DNS interno para mejorar resiliencia y reducir complejidad operativa. Muy relevante para devs de infraestructura y SREs: explica decisiones de diseño reales (trade-offs, herramientas elegidas, lecciones aprendidas) en un sistema a escala masiva.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<p><strong>Modernización de speed.python.org</strong><br />\nEl equipo de Python actualiza la plataforma de benchmarking oficial del lenguaje. Relevante para devs que siguen el rendimiento de CPython: la infraestructura renovada permitirá datos de performance más fiables y frecuentes, útil para evaluar mejoras entre versiones.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🗑️ Descartados como ruido</h3>\n<p>| Enlace | Motivo |<br />\n|---|---|<br />\n| Magic/D&amp;D unionización | Sin relevancia técnica para devs |<br />\n| QBasically | Sitio introductorio a QBasic; valor histórico/nostálgico, nulo impacto práctico actual |</p>",
+  "items_count": 5,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Claymation with Three.js",
+      "link": "https://github.com/fournarin/claymation"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "QBasically",
+      "link": "https://www.qbasically.com/"
+    },
+    {
+      "source": "Python Insider",
+      "category": "Dev",
+      "title": "Modernising speed.python.org",
+      "link": "https://blog.python.org/2026/12/spe-refresh/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+    }
+  ]
+}
