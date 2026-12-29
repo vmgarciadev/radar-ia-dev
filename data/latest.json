@@ -1,39 +1,27 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T17:21:43",
-  "summary_markdown": "## IA\n\n*No se encontraron artículos de IA con suficiente relevancia técnica en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n**Claymation con Three.js**\nRepositorio que implementa un efecto visual estilo \"claymation\" (arcilla animada) usando Three.js mediante shaders y post-procesamiento. Útil como referencia técnica para devs que trabajan con gráficos 3D en web: muestra técnicas concretas de renderizado no fotorrealista (NPR) aplicables a proyectos creativos o de juegos.\n`[Útil]`\n\n---\n\n**Re-arquitectura del DNS de GitHub**\nGitHub documenta cómo simplificó y fortaleció su stack DNS interno para mejorar resiliencia y reducir complejidad operativa. Muy relevante para devs de infraestructura y SREs: explica decisiones de diseño reales (trade-offs, herramientas elegidas, lecciones aprendidas) en un sistema a escala masiva.\n`[Alto impacto]`\n\n---\n\n**Modernización de speed.python.org**\nEl equipo de Python actualiza la plataforma de benchmarking oficial del lenguaje. Relevante para devs que siguen el rendimiento de CPython: la infraestructura renovada permitirá datos de performance más fiables y frecuentes, útil para evaluar mejoras entre versiones.\n`[Útil]`\n\n---\n\n### 🗑️ Descartados como ruido\n\n| Enlace | Motivo |\n|---|---|\n| Magic/D&D unionización | Sin relevancia técnica para devs |\n| QBasically | Sitio introductorio a QBasic; valor histórico/nostálgico, nulo impacto práctico actual |",
-  "summary_html": "<h2>IA</h2>\n<p><em>No se encontraron artículos de IA con suficiente relevancia técnica en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<p><strong>Claymation con Three.js</strong><br />\nRepositorio que implementa un efecto visual estilo \"claymation\" (arcilla animada) usando Three.js mediante shaders y post-procesamiento. Útil como referencia técnica para devs que trabajan con gráficos 3D en web: muestra técnicas concretas de renderizado no fotorrealista (NPR) aplicables a proyectos creativos o de juegos.<br />\n<code>[Útil]</code></p>\n<hr />\n<p><strong>Re-arquitectura del DNS de GitHub</strong><br />\nGitHub documenta cómo simplificó y fortaleció su stack DNS interno para mejorar resiliencia y reducir complejidad operativa. Muy relevante para devs de infraestructura y SREs: explica decisiones de diseño reales (trade-offs, herramientas elegidas, lecciones aprendidas) en un sistema a escala masiva.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<p><strong>Modernización de speed.python.org</strong><br />\nEl equipo de Python actualiza la plataforma de benchmarking oficial del lenguaje. Relevante para devs que siguen el rendimiento de CPython: la infraestructura renovada permitirá datos de performance más fiables y frecuentes, útil para evaluar mejoras entre versiones.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🗑️ Descartados como ruido</h3>\n<p>| Enlace | Motivo |<br />\n|---|---|<br />\n| Magic/D&amp;D unionización | Sin relevancia técnica para devs |<br />\n| QBasically | Sitio introductorio a QBasic; valor histórico/nostálgico, nulo impacto práctico actual |</p>",
-  "items_count": 5,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T15:30:38",
+  "summary_markdown": "## IA\n\n- **Kanti TTS – modelo de síntesis de voz de 254 KB sin GPU**\nMotor de Text-to-Speech neural, open-source, que corre íntegramente en CPU con un peso de solo 254 KB. Relevante para devs que necesiten TTS embebido en dispositivos edge, aplicaciones offline o entornos con recursos muy limitados (IoT, apps móviles, CLIs ligeras) sin depender de APIs externas ni hardware acelerado. **[Alto impacto]**\n\n- **¿Proliferarán los jailbreaks con LLMs \"crackeados\" baratos?**\nHilo de discusión que plantea si la disponibilidad de modelos destilados/filtrados a bajo coste incentivará el bypass masivo de servicios freemium. Interesante para devs que diseñen sistemas con LLMs como backend: obliga a repensar rate limiting, validación de outputs y capas de seguridad adicionales más allá de los guardrails del modelo. **[Útil]**\n\n---\n\n## Dev / Ingeniería\n\n- **No confíes ciegamente en proyectos \"vibe coded\", aunque sean open source**\nArtículo de alerta sobre código generado con IA y publicado en GitHub sin revisión humana rigurosa: puede contener dependencias maliciosas, lógica incorrecta o vulnerabilidades no detectadas. Para cualquier dev que evalúe librerías de terceros, refuerza la necesidad de auditar el historial de commits, revisar dependencias con herramientas como `npm audit` / `pip-audit` y no asumir que \"open source = seguro\" cuando el autor es el propio LLM. **[Alto impacto]**\n\n---\n\n> **Señal general:** Los tres ítems apuntan a la misma tensión emergente — la IA genera artefactos (código, modelos, bypass) cada vez más accesibles, pero sin los controles de calidad y seguridad que un dev debe suplir activamente.",
+  "summary_html": "<h2>IA</h2>\n<ul>\n<li>\n<p><strong>Kanti TTS – modelo de síntesis de voz de 254 KB sin GPU</strong><br />\nMotor de Text-to-Speech neural, open-source, que corre íntegramente en CPU con un peso de solo 254 KB. Relevante para devs que necesiten TTS embebido en dispositivos edge, aplicaciones offline o entornos con recursos muy limitados (IoT, apps móviles, CLIs ligeras) sin depender de APIs externas ni hardware acelerado. <strong>[Alto impacto]</strong></p>\n</li>\n<li>\n<p><strong>¿Proliferarán los jailbreaks con LLMs \"crackeados\" baratos?</strong><br />\nHilo de discusión que plantea si la disponibilidad de modelos destilados/filtrados a bajo coste incentivará el bypass masivo de servicios freemium. Interesante para devs que diseñen sistemas con LLMs como backend: obliga a repensar rate limiting, validación de outputs y capas de seguridad adicionales más allá de los guardrails del modelo. <strong>[Útil]</strong></p>\n</li>\n</ul>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<ul>\n<li><strong>No confíes ciegamente en proyectos \"vibe coded\", aunque sean open source</strong><br />\nArtículo de alerta sobre código generado con IA y publicado en GitHub sin revisión humana rigurosa: puede contener dependencias maliciosas, lógica incorrecta o vulnerabilidades no detectadas. Para cualquier dev que evalúe librerías de terceros, refuerza la necesidad de auditar el historial de commits, revisar dependencias con herramientas como <code>npm audit</code> / <code>pip-audit</code> y no asumir que \"open source = seguro\" cuando el autor es el propio LLM. <strong>[Alto impacto]</strong></li>\n</ul>\n<hr />\n<blockquote>\n<p><strong>Señal general:</strong> Los tres ítems apuntan a la misma tensión emergente — la IA genera artefactos (código, modelos, bypass) cada vez más accesibles, pero sin los controles de calidad y seguridad que un dev debe suplir activamente.</p>\n</blockquote>",
+  "items_count": 3,
   "items": [
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation"
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "link": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Magic the Gathering and D&D staff have unionized",
-      "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory"
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "link": "https://kantiai.com/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "QBasically",
-      "link": "https://www.qbasically.com/"
-    },
-    {
-      "source": "Python Insider",
-      "category": "Dev",
-      "title": "Modernising speed.python.org",
-      "link": "https://blog.python.org/2026/12/spe-refresh/"
-    },
-    {
-      "source": "GitHub Blog",
-      "category": "Dev",
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "link": "https://news.ycombinator.com/item?id=51104172"
     }
   ]
 }
