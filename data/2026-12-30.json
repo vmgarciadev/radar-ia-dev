@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T14:47:24",
+  "summary_markdown": "## IA\n\n*(Sin entradas de IA relevantes en este lote de feeds)*\n\n---\n\n## Dev / Ingeniería\n\n### 🔐 Fingerprinting de terminales online: mentiras y `TERM=xterm-256color`\n**Qué es:** Charla de la 40c3 que explora cómo las configuraciones de terminal (variables de entorno, capacidades del emulador, etc.) pueden usarse para identificar/fingerprear usuarios de forma pasiva.\n**Por qué importa:** Si construyes herramientas CLI, proxies SSH, shells web o servicios que interactúan con terminales, este vector de identificación no obvia puede filtrar información de usuario sin que nadie lo sepa. Relevante también para red teams y pentesters.\n`[Útil]`\n\n---\n\n### 🎄 Webs que cierran por vacaciones \"por seguridad\"\n**Qué es:** Recopilación sarcástica de sitios reales que justifican cierres navideños bajo pretexto de seguridad.\n**Por qué importa:** Señal de malas prácticas de operaciones y arquitectura: un sistema bien diseñado no necesita ventanas de mantenimiento forzadas por calendario. Útil como anti-patrón a citar en conversaciones sobre disponibilidad y DevOps.\n`[Útil]`\n\n---\n\n### ⚡ Compilador Wasm rápido, verificado formalmente y confiable\n**Qué es:** Paper en arXiv que presenta un compilador WebAssembly con verificación formal de corrección, orientado a ser tanto eficiente como demostrable como seguro.\n**Por qué importa:** WebAssembly está ganando peso en edge computing, plugins seguros y sandboxing. Tener un compilador formalmente verificado reduce drásticamente la superficie de bugs de seguridad en la capa de compilación, algo crítico para entornos de producción que ejecutan código de terceros.\n`[Alto impacto]`\n\n---\n\n### 🔑 Niels Provos (creador de bcrypt) sobre seguridad, honeypots y agentes IA\n**Qué es:** Entrevista en el blog de GitHub con el creador de bcrypt, donde habla sobre el diseño de bcrypt, honeypots modernos, agentes de IA y cómo anticipar fallos de seguridad.\n**Por qué importa:** La perspectiva de alguien que diseñó primitivas criptográficas que siguen usándose 25+ años después es valiosa para cualquier dev que tome decisiones de seguridad. El ángulo sobre agentes IA y seguridad es especialmente oportuno: cómo modelar amenazas en sistemas donde el agente actúa de forma autónoma.\n`[Alto impacto]`",
+  "summary_html": "<h2>IA</h2>\n<p><em>(Sin entradas de IA relevantes en este lote de feeds)</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🔐 Fingerprinting de terminales online: mentiras y <code>TERM=xterm-256color</code></h3>\n<p><strong>Qué es:</strong> Charla de la 40c3 que explora cómo las configuraciones de terminal (variables de entorno, capacidades del emulador, etc.) pueden usarse para identificar/fingerprear usuarios de forma pasiva.<br />\n<strong>Por qué importa:</strong> Si construyes herramientas CLI, proxies SSH, shells web o servicios que interactúan con terminales, este vector de identificación no obvia puede filtrar información de usuario sin que nadie lo sepa. Relevante también para red teams y pentesters.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>🎄 Webs que cierran por vacaciones \"por seguridad\"</h3>\n<p><strong>Qué es:</strong> Recopilación sarcástica de sitios reales que justifican cierres navideños bajo pretexto de seguridad.<br />\n<strong>Por qué importa:</strong> Señal de malas prácticas de operaciones y arquitectura: un sistema bien diseñado no necesita ventanas de mantenimiento forzadas por calendario. Útil como anti-patrón a citar en conversaciones sobre disponibilidad y DevOps.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>⚡ Compilador Wasm rápido, verificado formalmente y confiable</h3>\n<p><strong>Qué es:</strong> Paper en arXiv que presenta un compilador WebAssembly con verificación formal de corrección, orientado a ser tanto eficiente como demostrable como seguro.<br />\n<strong>Por qué importa:</strong> WebAssembly está ganando peso en edge computing, plugins seguros y sandboxing. Tener un compilador formalmente verificado reduce drásticamente la superficie de bugs de seguridad en la capa de compilación, algo crítico para entornos de producción que ejecutan código de terceros.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h3>🔑 Niels Provos (creador de bcrypt) sobre seguridad, honeypots y agentes IA</h3>\n<p><strong>Qué es:</strong> Entrevista en el blog de GitHub con el creador de bcrypt, donde habla sobre el diseño de bcrypt, honeypots modernos, agentes de IA y cómo anticipar fallos de seguridad.<br />\n<strong>Por qué importa:</strong> La perspectiva de alguien que diseñó primitivas criptográficas que siguen usándose 25+ años después es valiosa para cualquier dev que tome decisiones de seguridad. El ángulo sobre agentes IA y seguridad es especialmente oportuno: cómo modelar amenazas en sistemas donde el agente actúa de forma autónoma.<br />\n<code>[Alto impacto]</code></p>",
+  "items_count": 4,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "link": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+    }
+  ]
+}
