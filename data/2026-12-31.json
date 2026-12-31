@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T14:58:18",
+  "summary_markdown": "## IA\n\n### Kimi 3.2 Flash (332B)\n**Qué es:** Nuevo modelo MoE de 332B parámetros de Moonshot AI, en variante \"Flash\" optimizada para velocidad.\n**Por qué importa:** Un modelo de esta escala con perfil de baja latencia amplía las opciones viables para inferencia en producción fuera del duopolio OpenAI/Anthropic. Vale la pena benchmarkearlo contra Mixtral y DeepSeek en tus pipelines.\n`[Alto impacto]`\n\n---\n\n## Dev / Ingeniería\n\n### 9.502 lenguajes de programación en un bucle autorreproducible (Quine)\n**Qué es:** Experimento extremo de *quine* (programa que genera su propio código fuente) encadenado a través de miles de lenguajes de programación.\n**Por qué importa:** Más que producción, es un caso límite fascinante sobre portabilidad de sintaxis, bootstrapping de compiladores y los fundamentos de la computación. Referencia útil si trabajas en metaprogramación o diseño de lenguajes.\n`[Útil]`\n\n---\n\n### Maybe We're All a Bit Liable?\n**Qué es:** Reflexión técnico-legal sobre la responsabilidad del desarrollador en software defectuoso o dañino, especialmente en el contexto actual de IA y automatización.\n**Por qué importa:** La discusión sobre *software liability* está ganando tracción regulatoria (EU Cyber Resilience Act, AI Act). Entender el panorama legal emergente es cada vez más parte del trabajo de un dev, no solo del área legal.\n`[Útil]`\n\n---\n\n### Top Blog Posts de GitHub 2026: Agentes, automatización y Git\n**Qué es:** Recopilación de los posts más relevantes del blog de GitHub durante 2026, centrados en coding agents, CI/CD automatizado y la capa interna de Git.\n**Por qué importa:** Sirve como mapa rápido de hacia dónde está evolucionando el tooling de GitHub (Actions, Copilot agents, etc.). Útil para identificar qué adoptar antes de que se vuelva estándar de industria.\n`[Útil]`",
+  "summary_html": "<h2>IA</h2>\n<h3>Kimi 3.2 Flash (332B)</h3>\n<p><strong>Qué es:</strong> Nuevo modelo MoE de 332B parámetros de Moonshot AI, en variante \"Flash\" optimizada para velocidad.<br />\n<strong>Por qué importa:</strong> Un modelo de esta escala con perfil de baja latencia amplía las opciones viables para inferencia en producción fuera del duopolio OpenAI/Anthropic. Vale la pena benchmarkearlo contra Mixtral y DeepSeek en tus pipelines.<br />\n<code>[Alto impacto]</code></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>9.502 lenguajes de programación en un bucle autorreproducible (Quine)</h3>\n<p><strong>Qué es:</strong> Experimento extremo de <em>quine</em> (programa que genera su propio código fuente) encadenado a través de miles de lenguajes de programación.<br />\n<strong>Por qué importa:</strong> Más que producción, es un caso límite fascinante sobre portabilidad de sintaxis, bootstrapping de compiladores y los fundamentos de la computación. Referencia útil si trabajas en metaprogramación o diseño de lenguajes.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Maybe We're All a Bit Liable?</h3>\n<p><strong>Qué es:</strong> Reflexión técnico-legal sobre la responsabilidad del desarrollador en software defectuoso o dañino, especialmente en el contexto actual de IA y automatización.<br />\n<strong>Por qué importa:</strong> La discusión sobre <em>software liability</em> está ganando tracción regulatoria (EU Cyber Resilience Act, AI Act). Entender el panorama legal emergente es cada vez más parte del trabajo de un dev, no solo del área legal.<br />\n<code>[Útil]</code></p>\n<hr />\n<h3>Top Blog Posts de GitHub 2026: Agentes, automatización y Git</h3>\n<p><strong>Qué es:</strong> Recopilación de los posts más relevantes del blog de GitHub durante 2026, centrados en coding agents, CI/CD automatizado y la capa interna de Git.<br />\n<strong>Por qué importa:</strong> Sirve como mapa rápido de hacia dónde está evolucionando el tooling de GitHub (Actions, Copilot agents, etc.). Útil para identificar qué adoptar antes de que se vuelva estándar de industria.<br />\n<code>[Útil]</code></p>",
+  "items_count": 4,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Kimi 3.2 Flash (332B)",
+      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Maybe We're All a Bit Liable?",
+      "link": "https://leejo.github.io/2026/12/31/liability/"
+    },
+    {
+      "source": "GitHub Blog",
+      "category": "Dev",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+    }
+  ]
+}
