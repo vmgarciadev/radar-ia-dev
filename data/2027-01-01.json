@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T15:27:54",
+  "summary_markdown": "## IA\n\n### Agentic Resource Discovery 1.0 + Banyan (Hugging Face)\n**Qué es:** Hugging Face lanza una especificación abierta y una herramienta llamada Banyan que permite a agentes de IA descubrir y conectarse dinámicamente a fuentes de datos abiertas (datasets, APIs, repositorios) sin necesidad de hardcodear los recursos.\n\n**Por qué importa:** Si construyes agentes o pipelines RAG, esto resuelve uno de los problemas más prácticos: que el agente sepa *dónde buscar* datos relevantes de forma autónoma y estandarizada, sin configuración manual por cada fuente. Potencialmente reduce mucho el trabajo de integración.\n\n**[Alto impacto]**\n\n---\n\n## Dev / Ingeniería\n\n### No Trace Project\n**Qué es:** Proyecto/recurso orientado a privacidad y anonimato técnico, aparentemente una guía o conjunto de herramientas para reducir rastros digitales.\n\n**Por qué importa:** Puede ser relevante para devs que trabajan en aplicaciones con requisitos de privacidad, auditorías de seguridad o simplemente para entender qué huellas dejan sus sistemas.\n\n**[Útil]**\n\n---\n\n> ⚠️ **Descartados por ruido bajo o contenido no técnico:**\n> - **\"Happy Super Prime 2027\"** → Curiosidad matemática sobre el número 2027. Sin aplicación práctica directa.\n> - **\"My ears are getting worse and disk space is getting more expensive\"** → Reflexión personal/blog post opinativo. Sin contenido técnico accionable.",
+  "summary_html": "<h2>IA</h2>\n<h3>Agentic Resource Discovery 1.0 + Banyan (Hugging Face)</h3>\n<p><strong>Qué es:</strong> Hugging Face lanza una especificación abierta y una herramienta llamada Banyan que permite a agentes de IA descubrir y conectarse dinámicamente a fuentes de datos abiertas (datasets, APIs, repositorios) sin necesidad de hardcodear los recursos.</p>\n<p><strong>Por qué importa:</strong> Si construyes agentes o pipelines RAG, esto resuelve uno de los problemas más prácticos: que el agente sepa <em>dónde buscar</em> datos relevantes de forma autónoma y estandarizada, sin configuración manual por cada fuente. Potencialmente reduce mucho el trabajo de integración.</p>\n<p><strong>[Alto impacto]</strong></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>No Trace Project</h3>\n<p><strong>Qué es:</strong> Proyecto/recurso orientado a privacidad y anonimato técnico, aparentemente una guía o conjunto de herramientas para reducir rastros digitales.</p>\n<p><strong>Por qué importa:</strong> Puede ser relevante para devs que trabajan en aplicaciones con requisitos de privacidad, auditorías de seguridad o simplemente para entender qué huellas dejan sus sistemas.</p>\n<p><strong>[Útil]</strong></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartados por ruido bajo o contenido no técnico:</strong><br />\n- <strong>\"Happy Super Prime 2027\"</strong> → Curiosidad matemática sobre el número 2027. Sin aplicación práctica directa.<br />\n- <strong>\"My ears are getting worse and disk space is getting more expensive\"</strong> → Reflexión personal/blog post opinativo. Sin contenido técnico accionable.</p>\n</blockquote>",
+  "items_count": 4,
+  "items": [
+    {
+      "source": "Hugging Face Blog",
+      "category": "AI",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "No Trace Project",
+      "link": "https://www.notrace.how/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Happy Super Prime 2027 New Year to All",
+      "link": "https://t5k.org/curios/page.php?number_id=6053386"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/"
+    }
+  ]
+}
