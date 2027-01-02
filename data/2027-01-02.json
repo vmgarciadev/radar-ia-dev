@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:09:26",
+  "summary_markdown": "## IA\n\n*No se encontraron entradas relevantes de IA en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n### 🗺️ CoMaps 2026.12.27 — Mapas de interiores\n**Qué es:** Nueva versión de CoMaps (fork de OSM/Maps.me) que incorpora soporte para mapas de interiores (indoor maps), permitiendo navegar dentro de edificios como aeropuertos o centros comerciales.\n**Por qué importa:** Si trabajas en apps de navegación, accesibilidad o experiencias de localización en espacios cerrados, es una referencia open source a seguir y potencialmente integrar.\n`[Útil]`\n\n---\n\n## 🗑️ Descartados por irrelevancia técnica\n\n| Entrada | Motivo |\n|---|---|\n| *Yes, you can easily buy followers* | Contenido promocional/spam sin valor técnico |\n| *Semaglutide linked to weight loss...* | Estudio médico sin relación con desarrollo o IA |\n\n---\n\n> **Nota:** La lista analizada es muy corta y con alto porcentaje de ruido. Para un resumen más rico, se recomienda ampliar las fuentes RSS con feeds como **Lobsters, The Pragmatic Engineer, Import AI o The Batch**.",
+  "summary_html": "<h2>IA</h2>\n<p><em>No se encontraron entradas relevantes de IA en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🗺️ CoMaps 2026.12.27 — Mapas de interiores</h3>\n<p><strong>Qué es:</strong> Nueva versión de CoMaps (fork de OSM/Maps.me) que incorpora soporte para mapas de interiores (indoor maps), permitiendo navegar dentro de edificios como aeropuertos o centros comerciales.<br />\n<strong>Por qué importa:</strong> Si trabajas en apps de navegación, accesibilidad o experiencias de localización en espacios cerrados, es una referencia open source a seguir y potencialmente integrar.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>🗑️ Descartados por irrelevancia técnica</h2>\n<p>| Entrada | Motivo |<br />\n|---|---|<br />\n| <em>Yes, you can easily buy followers</em> | Contenido promocional/spam sin valor técnico |<br />\n| <em>Semaglutide linked to weight loss...</em> | Estudio médico sin relación con desarrollo o IA |</p>\n<hr />\n<blockquote>\n<p><strong>Nota:</strong> La lista analizada es muy corta y con alto porcentaje de ruido. Para un resumen más rico, se recomienda ampliar las fuentes RSS con feeds como <strong>Lobsters, The Pragmatic Engineer, Import AI o The Batch</strong>.</p>\n</blockquote>",
+  "items_count": 3,
+  "items": [
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Yes, you can easily buy followers",
+      "link": "https://smmsky.com/"
+    },
+    {
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
+    }
+  ]
+}

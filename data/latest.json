@@ -1,33 +1,27 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:27:54",
-  "summary_markdown": "## IA\n\n### Agentic Resource Discovery 1.0 + Banyan (Hugging Face)\n**Qué es:** Hugging Face lanza una especificación abierta y una herramienta llamada Banyan que permite a agentes de IA descubrir y conectarse dinámicamente a fuentes de datos abiertas (datasets, APIs, repositorios) sin necesidad de hardcodear los recursos.\n\n**Por qué importa:** Si construyes agentes o pipelines RAG, esto resuelve uno de los problemas más prácticos: que el agente sepa *dónde buscar* datos relevantes de forma autónoma y estandarizada, sin configuración manual por cada fuente. Potencialmente reduce mucho el trabajo de integración.\n\n**[Alto impacto]**\n\n---\n\n## Dev / Ingeniería\n\n### No Trace Project\n**Qué es:** Proyecto/recurso orientado a privacidad y anonimato técnico, aparentemente una guía o conjunto de herramientas para reducir rastros digitales.\n\n**Por qué importa:** Puede ser relevante para devs que trabajan en aplicaciones con requisitos de privacidad, auditorías de seguridad o simplemente para entender qué huellas dejan sus sistemas.\n\n**[Útil]**\n\n---\n\n> ⚠️ **Descartados por ruido bajo o contenido no técnico:**\n> - **\"Happy Super Prime 2027\"** → Curiosidad matemática sobre el número 2027. Sin aplicación práctica directa.\n> - **\"My ears are getting worse and disk space is getting more expensive\"** → Reflexión personal/blog post opinativo. Sin contenido técnico accionable.",
-  "summary_html": "<h2>IA</h2>\n<h3>Agentic Resource Discovery 1.0 + Banyan (Hugging Face)</h3>\n<p><strong>Qué es:</strong> Hugging Face lanza una especificación abierta y una herramienta llamada Banyan que permite a agentes de IA descubrir y conectarse dinámicamente a fuentes de datos abiertas (datasets, APIs, repositorios) sin necesidad de hardcodear los recursos.</p>\n<p><strong>Por qué importa:</strong> Si construyes agentes o pipelines RAG, esto resuelve uno de los problemas más prácticos: que el agente sepa <em>dónde buscar</em> datos relevantes de forma autónoma y estandarizada, sin configuración manual por cada fuente. Potencialmente reduce mucho el trabajo de integración.</p>\n<p><strong>[Alto impacto]</strong></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>No Trace Project</h3>\n<p><strong>Qué es:</strong> Proyecto/recurso orientado a privacidad y anonimato técnico, aparentemente una guía o conjunto de herramientas para reducir rastros digitales.</p>\n<p><strong>Por qué importa:</strong> Puede ser relevante para devs que trabajan en aplicaciones con requisitos de privacidad, auditorías de seguridad o simplemente para entender qué huellas dejan sus sistemas.</p>\n<p><strong>[Útil]</strong></p>\n<hr />\n<blockquote>\n<p>⚠️ <strong>Descartados por ruido bajo o contenido no técnico:</strong><br />\n- <strong>\"Happy Super Prime 2027\"</strong> → Curiosidad matemática sobre el número 2027. Sin aplicación práctica directa.<br />\n- <strong>\"My ears are getting worse and disk space is getting more expensive\"</strong> → Reflexión personal/blog post opinativo. Sin contenido técnico accionable.</p>\n</blockquote>",
-  "items_count": 4,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:09:26",
+  "summary_markdown": "## IA\n\n*No se encontraron entradas relevantes de IA en esta lista.*\n\n---\n\n## Dev / Ingeniería\n\n### 🗺️ CoMaps 2026.12.27 — Mapas de interiores\n**Qué es:** Nueva versión de CoMaps (fork de OSM/Maps.me) que incorpora soporte para mapas de interiores (indoor maps), permitiendo navegar dentro de edificios como aeropuertos o centros comerciales.\n**Por qué importa:** Si trabajas en apps de navegación, accesibilidad o experiencias de localización en espacios cerrados, es una referencia open source a seguir y potencialmente integrar.\n`[Útil]`\n\n---\n\n## 🗑️ Descartados por irrelevancia técnica\n\n| Entrada | Motivo |\n|---|---|\n| *Yes, you can easily buy followers* | Contenido promocional/spam sin valor técnico |\n| *Semaglutide linked to weight loss...* | Estudio médico sin relación con desarrollo o IA |\n\n---\n\n> **Nota:** La lista analizada es muy corta y con alto porcentaje de ruido. Para un resumen más rico, se recomienda ampliar las fuentes RSS con feeds como **Lobsters, The Pragmatic Engineer, Import AI o The Batch**.",
+  "summary_html": "<h2>IA</h2>\n<p><em>No se encontraron entradas relevantes de IA en esta lista.</em></p>\n<hr />\n<h2>Dev / Ingeniería</h2>\n<h3>🗺️ CoMaps 2026.12.27 — Mapas de interiores</h3>\n<p><strong>Qué es:</strong> Nueva versión de CoMaps (fork de OSM/Maps.me) que incorpora soporte para mapas de interiores (indoor maps), permitiendo navegar dentro de edificios como aeropuertos o centros comerciales.<br />\n<strong>Por qué importa:</strong> Si trabajas en apps de navegación, accesibilidad o experiencias de localización en espacios cerrados, es una referencia open source a seguir y potencialmente integrar.<br />\n<code>[Útil]</code></p>\n<hr />\n<h2>🗑️ Descartados por irrelevancia técnica</h2>\n<p>| Entrada | Motivo |<br />\n|---|---|<br />\n| <em>Yes, you can easily buy followers</em> | Contenido promocional/spam sin valor técnico |<br />\n| <em>Semaglutide linked to weight loss...</em> | Estudio médico sin relación con desarrollo o IA |</p>\n<hr />\n<blockquote>\n<p><strong>Nota:</strong> La lista analizada es muy corta y con alto porcentaje de ruido. Para un resumen más rico, se recomienda ampliar las fuentes RSS con feeds como <strong>Lobsters, The Pragmatic Engineer, Import AI o The Batch</strong>.</p>\n</blockquote>",
+  "items_count": 3,
   "items": [
     {
-      "source": "Hugging Face Blog",
-      "category": "AI",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "link": "https://huggingface.co/blog/agentic-resource-discovery"
+      "source": "Hacker News",
+      "category": "Dev",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "No Trace Project",
-      "link": "https://www.notrace.how/"
+      "title": "Yes, you can easily buy followers",
+      "link": "https://smmsky.com/"
     },
     {
       "source": "Hacker News",
       "category": "Dev",
-      "title": "Happy Super Prime 2027 New Year to All",
-      "link": "https://t5k.org/curios/page.php?number_id=6053386"
-    },
-    {
-      "source": "Hacker News",
-      "category": "Dev",
-      "title": "My ears are getting worse and disk space is getting more expensive",
-      "link": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/"
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "link": "https://doi.org/10.1001/jamanetworkopen.2026.50838"
     }
   ]
 }
